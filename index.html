@@ -1,480 +1,581 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="midnight"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<meta name="theme-color" content="#070a14"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<title>KES OIL x KES COIN — DEDAN ONYANGO CEO — KISUMU — PLC</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+<html lang="en" data-theme="midnight"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>KES COIN — FAMILY CRYPTO — KISUMU</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#070a14;--card:#11162a;--card2:#171e3a;--border:#242d4d;--accent:#00d395;--red:#ff4757;--blue:#3b82f6;--orange:#f59e0b;--gold:#FFD700;--text:#eef1f8;--muted:#9aa3b8}
-[data-theme="gold"]{--bg:#0d0a00;--card:#1a1400;--card2:#241c00;--border:#4a3a00;--accent:#FFD700;--text:#fff8dc;--muted:#c9b86a}
-[data-theme="emerald"]{--bg:#04120c;--card:#0a1f14;--card2:#0e2a1c;--border:#1a4a32;--accent:#00ff88;--text:#e6fff2;--muted:#8abfa5}
-[data-theme="ocean"]{--bg:#020a1a;--card:#0a1a33;--card2:#0e2547;--border:#1a3a6a;--accent:#00bfff;--text:#e6f5ff;--muted:#8ab4d6}
-[data-theme="light"]{--bg:#f4f6f9;--card:#ffffff;--card2:#eef2f7;--border:#d8dee8;--accent:#059669;--text:#0f172a;--muted:#64748b}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--text);min-height:100vh;font-family:'Inter',system-ui}
-h1{font-family:'Playfair Display',serif}
-h3{font-family:'Inter',sans-serif;font-size:13px;letter-spacing:.6px;font-weight:700;text-transform:uppercase;color:var(--muted)}
-.font-elegant{font-family:'Cormorant Garamond',serif}
-.font-mono{font-family:'JetBrains Mono',monospace}
-.header{background:#0f1329;border-bottom:1px solid var(--border);padding:14px 22px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:30;flex-wrap:wrap;gap:10px}
-[data-theme="light"] .header{background:#fff}
-.brand{font-family:'Playfair Display',serif;font-weight:900;font-size:20px;letter-spacing:.3px}
-.brand span{color:var(--gold)}
-.live-badge{background:var(--accent);color:#000;font-size:11px;padding:4px 10px;border-radius:20px;font-weight:800}
-.main{max-width:1320px;margin:0 auto;padding:18px 22px 90px}
-.price-hero{position:relative;background:linear-gradient(135deg,#0a102a 0%,#142a5a 45%,#0e2a22 100%);border:1px solid #2a4a8a;border-radius:20px;padding:26px;display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:center;margin-bottom:18px;overflow:hidden}
-.price-hero.kescoin{background:linear-gradient(135deg,#1a1400 0%,#2a2200 45%,#0a2a1a 100%);border-color:#FFD70066}
-.price{font-family:'JetBrains Mono',monospace;font-size:38px;font-weight:700;color:#fff;letter-spacing:-.5px;margin-top:6px}
-[data-theme="light"] .price{color:#0f172a}
-.sub{font-size:12.5px;color:var(--muted);margin-top:6px;line-height:1.55}
-.logo-wrap{display:flex;align-items:center;gap:14px}
-.logo{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;position:relative;overflow:hidden;box-shadow:0 8px 22px rgba(0,0,0,.4)}
-.logo-oil{background:radial-gradient(circle at 30% 30%,#FFE27A,#FF8C00 55%,#7a3f00);border:3px solid #FFD700}
-.logo-oil span{font-size:30px}
-.logo-kes{background:radial-gradient(circle at 30% 30%,#FFF8C5,#FFD700 45%,#B8860B 75%,#7a5a00);border:3px solid #fff2a0;color:#1a1400;font-weight:900;font-family:'Playfair Display',serif;font-size:18px;animation:coinSpin 5s ease-in-out infinite}
-@keyframes coinSpin{0%,100%{transform:rotateY(0)}50%{transform:rotateY(18deg) scale(1.03)}}
-.logo-kes::after{content:'';position:absolute;top:-20%;left:-30%;width:60%;height:140%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.75),transparent);transform:rotate(12deg);animation:shine 3.2s ease-in-out infinite}
-@keyframes shine{0%,100%{left:-40%}50%{left:110%}}
-.anim-stage{position:absolute;inset:0;pointer-events:none;overflow:hidden}
-.oil-drop{position:absolute;top:14px;width:16px;height:24px;background:linear-gradient(180deg,#FFD700,#FF8C00);border-radius:50% 50% 50% 50% / 62% 62% 38% 38%;animation:heroDrop 3.6s ease-in-out infinite}
-.oil-drop2{position:absolute;top:18px;width:10px;height:15px;background:linear-gradient(180deg,#FFD700,#FF8C00);border-radius:50% 50% 50% 50% / 62% 62% 38% 38%;opacity:.55;animation:heroDrop 4.4s ease-in-out infinite;animation-delay:.8s}
-@keyframes heroDrop{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
-.coin-float{position:absolute;top:16px;width:44px;height:44px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#FFF8C5,#FFD700 50%,#B8860B);display:flex;align-items:center;justify-content:center;font-weight:900;color:#1a1400;font-size:11px;animation:coinFloat 3s ease-in-out infinite}
-.coin-float2{position:absolute;top:22px;width:28px;height:28px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff,#FFD700);display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:800;color:#1a1400;opacity:.8;animation:coinFloat 3.8s ease-in-out infinite;animation-delay:.6s}
-@keyframes coinFloat{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-10px) rotate(3deg)}}
-.oil-wave{position:absolute;bottom:0;left:0;width:100%;height:38px;background:linear-gradient(90deg, rgba(255,180,0,.14), rgba(0,211,149,.10), rgba(255,180,0,.14))}
-.oil-wave-line{position:absolute;bottom:38px;left:0;width:100%;height:1px;background:linear-gradient(90deg,transparent, rgba(255,215,0,.55), transparent)}
-.coin-wave{position:absolute;bottom:0;left:0;width:100%;height:38px;background:linear-gradient(90deg, rgba(255,215,0,.22), rgba(0,211,149,.12), rgba(255,215,0,.22))}
-.bigOil{font-family:'Playfair Display',serif;font-size:42px;font-weight:900;letter-spacing:.5px;line-height:1;color:#FFD700}
-.tabs{display:flex;gap:8px;overflow:auto;padding:8px 0 14px;position:sticky;top:56px;background:var(--bg);z-index:20}
-.tabs button{background:var(--card);border:1px solid var(--border);color:var(--muted);padding:10px 16px;border-radius:999px;font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer}
-.tabs button.active{background:var(--accent);color:#000;border-color:var(--accent)}
-.tabs button.asset-tab.active{background:var(--gold);color:#000;border-color:var(--gold)}
-.tabs button.asset-tab-kes.active{background:#FFD700;color:#000;border-color:#FFD700}
-.grid{display:grid;grid-template-columns:2fr 1fr;gap:16px}
-@media(max-width:1100px){.grid{grid-template-columns:1fr}.price-hero{grid-template-columns:1fr}}
-.card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:20px}
-.card h3{margin-bottom:14px}
-.row{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #1e2642;font-size:13px;align-items:center}
-.btn{padding:11px 14px;border-radius:11px;border:none;font-weight:700;cursor:pointer;font-size:12px}
-.btn:active{transform:scale(.98)}
-button{cursor:pointer;touch-action:manipulation}
-input,select{touch-action:manipulation}
-.btn-buy{background:var(--accent);color:#000}.btn-sell{background:var(--red);color:#fff}.btn-blue{background:var(--blue);color:#fff}.btn-ghost{background:var(--card2);color:var(--text);border:1px solid var(--border)}.btn-orange{background:var(--gold);color:#000}.btn-logout{background:#ff4757;color:#fff;padding:8px 14px;border-radius:20px;font-size:11px}
-.input,select{width:100%;background:#0c1126;border:1px solid var(--border);color:#fff;padding:12px;border-radius:12px;margin:5px 0;font-size:13px}
-[data-theme="light"] .input,[data-theme="light"] select{background:#fff;color:#0f172a}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.kpi{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-.kpi .box{background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:14px;padding:13px}
-.finance-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-@media(max-width:800px){.finance-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:500px){.finance-grid{grid-template-columns:1fr}}
-.f-box{background:#0c1126;border:1px solid var(--border);border-radius:14px;padding:14px}
-[data-theme="light"] .f-box{background:#f8fafc}
-.f-box label{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;display:block;margin-bottom:5px;font-weight:700}
-.f-box b{font-size:16px;font-weight:700;font-family:'JetBrains Mono',monospace}
-canvas{width:100%;background:#0c1126;border:1px solid var(--border);border-radius:14px}
-.hidden{display:none}
-.depCard{background:#0c1126;border:1px solid #2a4a8a;border-radius:12px;padding:11px;margin:7px 0;font-size:12px;line-height:1.6}
-[data-theme="light"] .depCard{background:#fff}
-.legitText{line-height:1.85;color:#e8ecf6;font-size:14px}
-[data-theme="light"] .legitText{color:#0f172a}
-.legitTitle{font-size:17px;font-weight:700;margin-bottom:8px;font-family:'Playfair Display',serif}
-.oil-meter{height:6px;background:rgba(255,255,255,.12);border-radius:999px;overflow:hidden;margin-top:10px}
-.oil-meter-fill{height:100%;width:72%;background:linear-gradient(90deg,#FFD700,#FF8C00,#00d395);border-radius:999px}
-.coin-meter-fill{height:100%;width:68%;background:linear-gradient(90deg,#FFF8C5,#FFD700,#00d395);border-radius:999px}
-.tv-wrap{position:relative;background:#0b0e1e;border:1px solid #1e2642;border-radius:14px;overflow:hidden}
-.tv-toolbar{display:flex;gap:6px;align-items:center;padding:8px 10px;background:#0d1126;border-bottom:1px solid #1e2642;flex-wrap:wrap}
-.tv-btn{background:#1a2142;color:#cbd5e1;border:1px solid #242d4d;padding:6px 10px;border-radius:8px;font-size:11px;font-weight:700;cursor:pointer}
-.tv-btn.active{background:#FFD700;color:#000;border-color:#FFD700}
-.tv-ohlc{font-family:'JetBrains Mono',monospace;font-size:11px;color:#cbd5e1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.tv-canvas{width:100%;display:block;cursor:crosshair;touch-action:none}
-.tv-hint{font-size:11px;color:#8b93a7;padding:6px 10px;background:#0d1126;border-top:1px solid #1e2642}
-.chat-msg{max-width:85%;padding:9px 12px;border-radius:14px;line-height:1.5;font-size:13px}
-/* === MOBILE FEEL ONLY === */
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;overscroll-behavior-y:contain;overflow-x:hidden}
-*{ -webkit-tap-highlight-color:transparent }
-button,.btn,.tv-btn,.tabs button{touch-action:manipulation;user-select:none;-webkit-user-select:none;min-height:44px}
-input,select,textarea{font-size:16px !important}
-input:focus,select:focus{outline:2px solid var(--gold);outline-offset:1px}
-.header{padding-left:calc(14px + env(safe-area-inset-left));padding-right:calc(14px + env(safe-area-inset-right));padding-top:calc(10px + env(safe-area-inset-top))}
-.main{padding-bottom:calc(90px + env(safe-area-inset-bottom))}
-.tabs{-webkit-overflow-scrolling:touch;scrollbar-width:none}
-.tabs::-webkit-scrollbar{display:none}
-.tabs button{flex-shrink:0;padding:12px 16px;min-height:44px}
-.price-hero{padding:20px 16px}
-.price{font-size:34px;word-break:break-word}
-.bigOil{font-size:34px;line-height:1.05}
-.logo{width:56px;height:56px}
-.logo-kes{font-size:16px}
-.btn{padding:13px 14px}
-.tv-toolbar{gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
-.tv-toolbar::-webkit-scrollbar{display:none}
-.tv-btn{min-height:38px;white-space:nowrap}
-.chat-msg{max-width:92%}
-#chatBox{height:340px}
-@media(max-width:700px){
-.header{padding:10px 12px;gap:8px}
-.brand{font-size:17px;line-height:1.2}
-.brand span{display:inline-block;margin-top:4px}
-.main{padding:12px 12px calc(90px + env(safe-area-inset-bottom))}
-.price-hero{grid-template-columns:1fr;gap:14px;border-radius:16px}
-.grid{grid-template-columns:1fr;gap:12px}
-.grid2{grid-template-columns:1fr;gap:8px}
-.finance-grid{grid-template-columns:1fr 1fr}
-.kpi{grid-template-columns:1fr}
-.card{padding:16px 14px;border-radius:16px}
-.price{font-size:30px}
-.bigOil{font-size:30px}
-.row{flex-wrap:wrap;gap:6px}
-.row b{font-size:13px}
-.f-box b{font-size:14px}
-canvas{border-radius:12px}
-#candleCanvas{height:180px !important}
-#fullCandleCanvas{height:300px !important}
-.tabs{top:52px;padding:6px 0 10px}
-.logo-wrap{flex-wrap:wrap}
-.live-badge{font-size:10px}
-}
-@media(max-width:420px){
-.finance-grid{grid-template-columns:1fr}
-.brand{font-size:15px}
-.price{font-size:27px}
-.bigOil{font-size:27px}
-.header > div:last-child{width:100%;justify-content:flex-start}
-#themeSelect{flex:1}
-}
-button:active,.btn:active,.tv-btn:active,.tabs button:active{transform:scale(.97);opacity:.92}
+[data-theme="light"]{--bg:#fff;--card:#fff;--card2:#f1f5f9;--border:#dbe2ec;--accent:#059669;--text:#0f172a;--muted:#64748b}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--bg);color:var(--text);font-family:Inter,system-ui;min-height:100vh}
+h3{font-size:12px;letter-spacing:.6px;color:var(--muted);text-transform:uppercase;margin-bottom:10px}
+.header{background:var(--card);border-bottom:1px solid var(--border);padding:12px 16px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:30;flex-wrap:wrap;gap:8px}
+.brand{font-family:'Playfair Display',serif;font-weight:900;font-size:18px}.brand span{color:var(--gold)}
+.main{max-width:1280px;margin:0 auto;padding:14px 14px 80px}
+.hero{background:linear-gradient(135deg,#1a1400,#2a2200 45%,#0a2a1a);border:1px solid #FFD70066;border-radius:18px;padding:18px;display:grid;grid-template-columns:1.1fr .9fr;gap:14px;overflow:hidden;position:relative}
+[data-theme="light"] .hero{background:linear-gradient(135deg,#fff8dc,#fef3c7,#ecfdf5)}
+.price{font-family:'JetBrains Mono',monospace;font-size:34px;font-weight:700;margin-top:8px}.sub{font-size:12px;color:var(--muted);line-height:1.6;margin-top:6px}
+.coin{width:56px;height:56px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#FFF8C5,#FFD700 50%,#B8860B);display:flex;align-items:center;justify-content:center;font-weight:900;color:#1a1400;font-family:'Playfair Display',serif;animation:spin 4s ease-in-out infinite;flex-shrink:0}
+@keyframes spin{0%,100%{transform:rotateY(0)}50%{transform:rotateY(25deg) scale(1.05)}}
+.float{position:absolute;width:36px;height:36px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#FFF8C5,#FFD700 55%,#B8860B);display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:900;color:#1a1400;animation:fl 3s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.tabs{display:flex;gap:7px;overflow:auto;padding:10px 0;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
+.tabs button{background:var(--card);border:1px solid var(--border);color:var(--muted);padding:11px 14px;border-radius:999px;font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer;min-height:42px}.tabs button.active{background:var(--accent);color:#000;border-color:var(--accent)}
+.grid{display:grid;grid-template-columns:2fr 1fr;gap:12px}@media(max-width:1000px){.grid,.hero{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px}
+.row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--border);font-size:13px;align-items:center;gap:8px}
+.btn{padding:12px 14px;border-radius:11px;border:none;font-weight:700;cursor:pointer;font-size:12px;min-height:44px}.btn:active{transform:scale(.97)}
+.buy{background:var(--accent);color:#000}.sell{background:var(--red);color:#fff}.blue{background:var(--blue);color:#fff}.ghost{background:var(--card2);color:var(--text);border:1px solid var(--border)}.orange{background:var(--gold);color:#000}.logout{background:#ff4757;color:#fff;padding:8px 12px;border-radius:20px;font-size:11px}
+.input,select{width:100%;background:var(--card2);border:1px solid var(--border);color:var(--text);padding:12px;border-radius:12px;margin:5px 0;font-size:16px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:600px){.grid2{grid-template-columns:1fr}}
+.fgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}@media(max-width:800px){.fgrid{grid-template-columns:1fr 1fr}}@media(max-width:480px){.fgrid{grid-template-columns:1fr}}
+.fbox{background:var(--card2);border:1px solid var(--border);border-radius:13px;padding:12px}.fbox label{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;font-weight:700;display:block;margin-bottom:5px}.fbox b{font-family:'JetBrains Mono',monospace;font-size:15px}
+canvas{width:100%;background:#0b0e1e;border:1px solid var(--border);border-radius:13px}[data-theme="light"] canvas{background:#fff}
+.hidden{display:none}.dep{background:var(--card2);border:1px solid var(--border);border-radius:12px;padding:11px;margin:7px 0;font-size:12px;line-height:1.6}
+.pill{display:inline-block;padding:5px 10px;border-radius:999px;font-size:11px;font-weight:800;background:#FFD700;color:#000;margin:2px}
+.faq{border:1px solid var(--border);border-radius:13px;margin-bottom:9px;background:var(--card2);overflow:hidden}.faq-q{width:100%;text-align:left;background:none;border:none;color:var(--text);padding:13px;font-weight:700;font-size:13px;cursor:pointer;display:flex;justify-content:space-between}.faq-a{display:none;padding:0 13px 13px;font-size:13px;line-height:1.7;color:var(--muted)}.faq.open .faq-a{display:block}.faq.open .faq-q{color:var(--gold)}
+.chat{max-width:85%;padding:9px 12px;border-radius:14px;font-size:13px;line-height:1.5}
+.pl-pos{color:#00d395 !important}.pl-neg{color:#ff4757 !important}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:10px}.cal-day{background:var(--card2);border:1px solid var(--border);border-radius:10px;padding:8px;min-height:58px;font-size:12px;position:relative}.cal-day.today{border:2px solid #00d395;background:rgba(0,211,149,.12)}.cal-day.dividend{background:linear-gradient(135deg,#FFD700,#FF8C00);color:#000;border-color:#FFD700;font-weight:800}.cal-day.dividend .sub{color:#1a1400}.cal-day.other{opacity:.35}.cal-head{font-size:11px;font-weight:800;color:var(--muted);text-align:center;padding:6px}
+@media(max-width:700px){.price{font-size:26px}.float{display:none}.cal-day{min-height:48px;padding:5px}}
 </style></head><body>
-<div class="header">
-<div class="brand">KES INC <span>TRADING PLC</span> <span style="font-size:10px;background:#FFD700;color:#000;padding:3px 8px;border-radius:10px;margin-left:6px">KES OIL x KES COIN — KISUMU</span> <span class="live-badge">● LIVE</span></div>
-<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-<select id="themeSelect" onchange="setTheme(this.value)" style="width:auto;padding:7px 10px;border-radius:20px;background:#0c1126;color:#fff;border:1px solid #242d4d;font-size:11px;font-weight:700"><option value="midnight">Midnight</option><option value="gold">Gold Oil</option><option value="emerald">Emerald</option><option value="ocean">Ocean</option><option value="light">Light</option></select>
-<span id="whoBadge" style="font-family:'Cormorant Garamond',serif;font-size:16px">Not logged</span> | <span id="fbStatus">● Live</span> <button class="btn btn-logout" onclick="logout()">Logout</button></div>
-</div>
-<div id="login" class="main" style="max-width:480px">
-<div class="card" style="padding:26px;text-align:center">
-<div style="display:flex;justify-content:center;gap:12px;margin-bottom:12px"><div class="logo logo-oil"><span>🛢️</span></div><div class="logo logo-kes">KES</div></div>
-<h1 style="font-size:30px;line-height:1.15">KES OIL <span style="color:var(--gold)">x KES COIN</span></h1>
-<p class="sub" style="font-family:'Cormorant Garamond',serif;font-size:17px">Built by DEDAN ONYANGO, CEO • Kisumu, Kenya • M-Pesa: 0741097779</p>
-<h3 style="margin-top:18px;text-align:left">Member Login</h3>
-<select id="memberSelect" class="input"></select>
-<input id="pinInput" class="input" type="password" placeholder="PIN ****">
-<button class="btn btn-buy" style="width:100%;margin-top:10px;padding:14px" onclick="doLogin()">Enter Trading Floor</button>
-<div class="sub" style="margin-top:10px;text-align:center">Secure • Private • 8 Founding Members Only + Equitify Investor • Price moves ONLY on trades</div>
-</div>
-</div>
+<div class="header"><div class="brand">KES INC <span>TRADING PLC</span> <span style="font-size:10px;background:#FFD700;color:#000;padding:3px 8px;border-radius:10px">KES COIN — FAMILY CRYPTO — KISUMU</span></div><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><select id="themeSelect" onchange="setTheme(this.value)" style="width:auto;padding:7px 10px;border-radius:20px;background:var(--card2);color:var(--text);border:1px solid var(--border);font-weight:700;font-size:12px"><option value="midnight">🌙 Dark</option><option value="light">☀️ White</option></select><span id="whoBadge">Not logged</span><span id="fbStatus">● Local</span><button class="btn logout" onclick="logout()">Logout</button></div></div>
+
+<div id="login" class="main" style="max-width:480px"><div class="card" style="text-align:center;padding:26px"><div class="pill">★ FAMILY CRYPTO ★</div><div style="display:flex;justify-content:center;margin:12px 0"><div class="coin">KES</div></div><h1 style="font-family:'Playfair Display',serif;font-size:30px">KES <span style="color:var(--gold)">COIN</span></h1><div style="font-weight:900;letter-spacing:3px;color:#FFD700;margin-top:6px">FAMILY CRYPTO</div><p class="sub" style="font-size:15px">Built by DEDAN ONYANGO, CEO • Kisumu • M-Pesa 0741097779 • For The Family, By The Family</p><h3 style="text-align:left;margin-top:18px">Member Login</h3><select id="memberSelect" class="input"></select><input id="pinInput" class="input" type="password" placeholder="PIN ****"><button class="btn buy" style="width:100%;padding:14px" onclick="doLogin()">Enter Trading Floor</button><div class="sub" style="text-align:center">8 Members Only + Equitify (Separate) • Price moves ONLY on trades<br>Start Price: <b>200 KES</b> • Spread: <b>4 KES</b> • Deposit Fee: <b>1.5%</b> • Dividends: <b>2x / Month</b></div><div id="loginStatus" class="sub" style="color:#00d395;text-align:center">✓ Ready — works even offline</div><div id="nextDivLogin" class="sub" style="text-align:center;font-weight:700;color:#FFD700"></div></div></div>
+
 <div id="app" class="main hidden">
-<div class="tabs" style="position:static;padding:0 0 10px">
-<button id="assetBtnOIL" class="asset-tab active" onclick="switchAsset('OIL')">🛢️ KES OIL</button>
-<button id="assetBtnKESCOIN" class="asset-tab-kes" onclick="switchAsset('KESCOIN')">🪙 KES COIN</button>
-<span style="margin-left:auto;font-size:12px;color:var(--muted);align-self:center;display:flex;gap:10px;flex-wrap:wrap"><span>Bid: <b id="laceBid" style="color:#ff8a8a">222.00</b></span><span>Mid: <b id="laceMid" style="color:#FFD700">224.00</b></span><span>Ask: <b id="laceAsk" style="color:#7ef0c8">226.00</b></span><span>Spread: <b id="laceSpread">4.00</b></span></span>
+<div class="hero"><div class="float" style="right:16px;top:14px">KES</div><div class="float" style="right:70px;top:44px;width:28px;height:28px;font-size:8px;animation-delay:.5s">K</div>
+<div><div class="sub" style="margin-top:0">KES COIN • Bid <b id="bid1" style="color:#ff8a8a">198.00</b> / Ask <b id="ask1" style="color:#7ef0c8">202.00</b> • Spread 4.00 • KISUMU</div><div style="display:flex;gap:12px;align-items:center;margin-top:10px"><div class="coin">KES</div><div><div style="font-family:'Playfair Display',serif;font-size:34px;font-weight:900;color:#FFD700;line-height:1">KES COIN</div><div style="font-size:14px;color:#e8c97a">Kenya Shilling Coin • Trade-Driven • Family Crypto</div><div style="margin-top:6px"><span class="pill">🪙 LIVE</span><span class="pill" style="background:#00d395">✓ TRADE-DRIVEN</span></div></div></div><div class="price" id="midPrice">200.00 KES</div><div class="sub">Live Market • M-Pesa 0741097779 • <span id="syncStatus">Local mode — all features work</span></div><div class="sub" id="nextDivHero" style="color:#FFD700;font-weight:700"></div><div class="grid2" style="margin-top:12px"><div class="fbox"><label>Available Balance</label><b id="myCash">KES 0.00</b></div><div class="fbox"><label>Shares + Live P/L</label><b id="myShares" class="pl-pos">0 • KES 0.00</b></div></div></div>
+<div><div class="card" style="padding:12px"><div style="display:flex;justify-content:space-between;margin-bottom:8px"><span style="font-size:11px;color:var(--muted)">KES COIN LIVE CHART</span><span style="font-size:11px;color:var(--accent)">● TRADE-DRIVEN</span></div><div style="display:flex;gap:6px;margin-bottom:8px;flex-wrap:wrap"><button class="btn ghost" style="padding:7px 10px;min-height:34px" onclick="setRange('all',this)">All</button><button class="btn ghost" style="padding:7px 10px;min-height:34px" onclick="setRange(30,this)">30</button><button class="btn ghost" style="padding:7px 10px;min-height:34px" onclick="setRange(15,this)">15</button><button class="btn ghost" style="padding:7px 10px;min-height:34px" onclick="zoomChart(-1)">−</button><button class="btn ghost" style="padding:7px 10px;min-height:34px" onclick="zoomChart(1)">+</button><span id="tvOhlc" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);align-self:center">O — H — L — C —</span></div><canvas id="candleCanvas" height="220" style="cursor:crosshair"></canvas><div class="sub">TradingView-style • Candles only • Drag to scroll • Hover for OHLC</div></div></div></div>
+
+<div class="tabs"><button id="b-trade" class="active" onclick="switchTab('trade')">Trade</button><button id="b-port" onclick="switchTab('port')">Leaderboard</button><button id="b-finance" style="background:var(--blue);color:#fff" onclick="switchTab('finance')">Finance</button><button id="b-news" onclick="switchTab('news')">News</button><button id="b-charts" onclick="switchTab('charts')">Chart</button><button id="b-company" class="hidden" onclick="switchTab('company')">Company <span id="pendingBadge" style="background:#ff4757;color:#fff;padding:1px 7px;border-radius:10px;font-size:10px;display:none">0</span></button><button id="b-div" class="hidden" onclick="switchTab('div')">Dividends</button><button id="b-calendar" onclick="switchTab('calendar')">📅 Calendar</button><button id="b-equitify" class="hidden" onclick="switchTab('equitify')">Equitify</button><button id="b-chat" onclick="switchTab('chat')">💬 Chat <span id="chatBadge" style="background:#FFD700;color:#000;padding:1px 7px;border-radius:10px;font-size:10px;display:none">0</span></button><button id="b-faq" onclick="switchTab('faq')">Aim &amp; Purpose</button><button id="b-faqs" onclick="switchTab('faqs')">❓ FAQ</button><button id="b-about" onclick="switchTab('about')">About</button></div>
+
+<div id="tab-trade" class="tab"><div class="grid"><div><div class="card"><h3>My Portfolio</h3><div class="grid2"><div><div class="sub">Available Balance</div><div id="pCash" style="font-size:22px;font-weight:800;font-family:'JetBrains Mono',monospace">KES 0.00</div></div><div><div class="sub">Shares + Live P/L</div><div id="pShares" style="font-size:19px;font-weight:800">0 • KES 0</div></div></div></div><div class="card" style="margin-top:12px"><h3>Trade KES COIN <span id="costLabel" style="color:var(--gold);text-transform:none;letter-spacing:0">Cost: KES 0</span></h3><div class="grid2"><input id="tradeQty" type="number" class="input" value="10" min="1" oninput="calcCost()"><div style="background:var(--card2);border:1px solid var(--border);border-radius:12px;padding:12px;display:flex;justify-content:space-between"><span style="font-size:11px;color:var(--muted)">Total + 0.5% Trade Fee</span><b id="tradeCost">KES 0</b></div></div><div class="grid2" style="margin-top:10px"><button class="btn buy" style="padding:15px" onclick="doTrade('buy')">Buy KES COIN</button><button class="btn sell" style="padding:15px" onclick="doTrade('sell')">Sell KES COIN</button></div><div class="sub">Buy at Ask pushes UP • Sell at Bid pushes DOWN • Price moves ONLY on trades. Spread 4 KES • Start 200 KES</div></div><div class="card" style="margin-top:12px"><h3>Live Trade Feed</h3><div id="tradeFeed"></div></div></div><div><div class="card"><h3>Leaderboard — Ranked by P/L — <span style="color:#00d395">Green = Profit</span> / <span style="color:#ff4757">Red = Loss</span></h3><div id="membersList"></div></div><div class="card" style="margin-top:12px;border:1px solid #FFD700"><h3>📅 Next Dividend</h3><div id="nextDivSide" class="sub" style="font-size:14px;font-weight:700;color:#FFD700"></div><button class="btn ghost" style="width:100%;margin-top:8px" onclick="switchTab('calendar')">View Calendar →</button></div></div></div></div>
+
+<div id="tab-port" class="tab hidden"><div class="card"><h3>Full Leaderboard</h3><div class="sub">Ranked by Live P/L. <span style="color:#00d395;font-weight:700">Green = Profit</span> • <span style="color:#ff4757;font-weight:700">Red = Loss</span>. Equitify is separate — not in leaderboard.</div><div id="membersListFull" style="margin-top:10px"></div></div></div>
+
+<div id="tab-finance" class="tab hidden"><div class="card" style="border:2px solid #3b82f6"><h3 style="color:#60a5fa">Finance — Live Portfolio</h3><div class="fgrid"><div class="fbox"><label>Available Balance</label><b id="fCash">KES 0.00</b></div><div class="fbox"><label>Total Deposited</label><b id="fTotDep">KES 0.00</b></div><div class="fbox"><label>Total Withdrawn</label><b id="fTotWith">KES 0.00</b></div><div class="fbox"><label>Shares — KES COIN</label><b id="fShares">0</b></div><div class="fbox"><label>Live P/L — Green = Profit / Red = Loss</label><b id="fLivePL">KES 0.00</b><div class="sub" id="fPLPct">0.00%</div></div><div class="fbox"><label>Equity</label><b id="fEquity" style="color:#FFD700">KES 0.00</b></div></div><div class="grid2" style="margin-top:12px"><div><div class="sub">Average Buy Price</div><b id="fAvg">-</b></div><div><div class="sub">Current Price</div><b id="fCurrent">200.00 KES</b></div></div></div><div class="grid" style="margin-top:12px"><div class="card" style="border:2px solid #f59e0b"><h3>Deposit — Goes to Admin — Fee 1.5%</h3><div class="sub">Deposit does NOT add cash until Admin approves. <b>Deposit fee 1.5%:</b> Deposit 10,000 → You get 9,850. Fee 150 goes to Company.</div><input id="depAmt" class="input" type="number" placeholder="Amount e.g 10000"><select id="depMethod" class="input"><option>M-Pesa to 0741097779</option><option>Cash to CEO</option></select><input id="depRef" class="input" placeholder="M-Pesa Code"><button class="btn orange" style="width:100%;padding:14px" onclick="requestDeposit()">Request Deposit — Send to Admin</button><div id="myDeposits" style="margin-top:10px"></div></div><div class="card" style="border:2px solid #ff4757"><h3>Withdrawal — Goes to Admin</h3><div class="sub">Withdrawal goes to Admin. Cash deducted only on approval.</div><input id="withAmt" class="input" type="number" placeholder="Amount"><input id="withPhone" class="input" placeholder="Your M-Pesa number"><button class="btn ghost" style="width:100%;border-color:var(--red);color:var(--red);padding:14px" onclick="requestWithdrawal()">Request Withdrawal — Send to Admin</button><div id="myWithdrawals" style="margin-top:10px"></div></div></div></div>
+
+<div id="tab-news" class="tab hidden"><div class="card"><h3>News</h3><div id="adminNewsBox" class="hidden card" style="background:var(--card2);border:1px dashed var(--orange);margin-bottom:12px"><div class="sub" style="color:var(--orange)">Admin Only — Publish News</div><input id="newsTitle" class="input" placeholder="Headline"><input id="newsBody" class="input" placeholder="Details..."><button class="btn orange" style="width:100%" onclick="publishNews()">Publish</button></div><div id="newsList"></div></div></div>
+
+<div id="tab-charts" class="tab hidden"><div class="card"><h3>Full Chart — KES COIN <button class="btn ghost" style="padding:6px;font-size:10px" onclick="resetCandles()">Reset Chart</button></h3><canvas id="fullCandleCanvas" height="420" style="cursor:crosshair"></canvas><div class="sub">TradingView-style • Candles only • Price scale right • Time scale bottom • Start 200 KES</div></div></div>
+
+<div id="tab-company" class="tab hidden"><div class="grid"><div class="card" style="border-color:var(--orange)"><h3>Company Profit / Loss — CEO Only</h3><div class="row"><span>Total P/L</span><b id="totComp">KES 0.00</b></div><div class="row"><span>Reinvested 50%</span><b id="totReinvest">KES 0.00</b></div><div class="row"><span>Hidden Pool</span><b id="hidPool" style="color:var(--orange)">KES 0.00</b></div><input id="compProfitInput" class="input" type="number" placeholder="1000000 profit or -800000 loss"><button class="btn orange" style="width:100%" onclick="setCompanyProfit()">Split &amp; Move Price</button><button class="btn ghost" style="width:100%;margin-top:8px" onclick="resetAllZero()">Reset All to 200</button><button class="btn ghost" style="width:100%;margin-top:8px" onclick="resetEquitifyOnly()">Reset Equitify Only to 1000</button></div><div><div class="card" style="border:2px solid #00d395"><h3>Deposits — Approve Here — CEO <span id="depCount">0 pending</span></h3><div class="sub" id="syncHint" style="margin-bottom:8px">Tap Approve to add cash instantly. Fee 1.5% applied.</div><div id="adminDeposits"></div><button class="btn ghost" style="width:100%;margin-top:8px" onclick="forceRefresh()">↻ Force Refresh From Server</button></div><div class="card" style="margin-top:12px;border:2px solid #ff4757"><h3>Withdrawals — Approve Here — CEO <span id="withCount">0 pending</span></h3><div id="adminWithdrawals"></div></div><div class="card" style="margin-top:12px"><h3>Edit Names &amp; PINs</h3><div id="adminSetup"></div><button class="btn ghost" style="width:100%;margin-top:8px" onclick="saveMembers()">Save Changes</button></div></div></div></div>
+
+<div id="tab-div" class="tab hidden"><div class="card" style="border:2px solid #FFD700"><h3>Dividends — CEO Only — 2x Per Month</h3><div class="sub" style="color:#FFD700;font-weight:700" id="divRuleText">Dividends are paid ONLY on the 2 scheduled days per month. See Calendar tab.</div><div class="row"><span>Hidden Pool</span><b id="hidPool2">KES 0.00</b></div><div class="row"><span>Today</span><b id="todayDivCheck">-</b></div><div class="row"><span>Next Dividend</span><b id="nextDivDiv" style="color:#FFD700">-</b></div><div class="row"><span>Dividends Paid This Month</span><b id="divCountMonth">0 / 2</b></div><button class="btn blue" style="width:100%;margin-top:10px;padding:14px" onclick="triggerDividends()">Trigger Dividends — Only On Dividend Day</button><div class="row" style="margin-top:10px"><span>Last Payout</span><span id="lastDiv" class="sub">None yet</span></div><div class="sub">Dividends to members only, proportional to shares. Equitify excluded. If today is NOT a dividend day, button is blocked — change date in Calendar tab if you must.</div><button class="btn ghost" style="width:100%;margin-top:10px" onclick="switchTab('calendar')">📅 Open Calendar to Change Dividend Dates</button></div></div>
+
+<div id="tab-calendar" class="tab hidden">
+<div class="card" style="border:2px solid #FFD700"><h3 style="color:#FFD700">📅 Family Calendar — Dividends 2x Per Month</h3><div class="sub">Everyone can see it. Only CEO can change dividend dates. Dividends can ONLY be triggered on these GOLD days.</div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px;flex-wrap:wrap;gap:8px"><button class="btn ghost" onclick="changeMonth(-1)">← Prev Month</button><b id="calTitle" style="font-size:18px">December 2026</b><button class="btn ghost" onclick="changeMonth(1)">Next Month →</button><button class="btn orange" onclick="goTodayCal()">Today</button></div>
+<div style="display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:12px"><div class="cal-head">SUN</div><div class="cal-head">MON</div><div class="cal-head">TUE</div><div class="cal-head">WED</div><div class="cal-head">THU</div><div class="cal-head">FRI</div><div class="cal-head">SAT</div></div>
+<div id="calGrid" class="cal-grid"></div>
+<div class="fgrid" style="margin-top:14px"><div class="fbox"><label>Next Dividend</label><b id="calNextDiv" style="color:#FFD700">-</b></div><div class="fbox"><label>Days Left</label><b id="calDaysLeft">-</b></div><div class="fbox"><label>Dividends This Month</label><b id="calDivCount">0 / 2</b></div></div>
+<div id="calLegend" class="sub" style="margin-top:10px">🟡 <b style="color:#FFD700">GOLD = Dividend Day</b> • 🟢 Green border = Today • Grey = Other month</div>
 </div>
-<div class="sub" style="margin-bottom:12px">⚡ Price stands still — moves ONLY when Investors or Equitify trade • Buy at Ask pushes UP • Sell at Bid pushes DOWN</div>
-<div class="price-hero" id="priceHero">
-<div class="anim-stage" id="animStage"><div class="oil-drop" style="right:28px"></div><div class="oil-drop2" style="right:58px"></div></div>
-<div>
-<div class="sub" style="color:#cbd5e1;font-family:'JetBrains Mono',monospace;margin-top:0"><span id="heroAssetLabel">KES OIL</span> • Bid <span id="bid1" style="color:#ff8a8a">222.00</span> / Ask <span id="ask1" style="color:#7ef0c8">226.00</span> • Spread <span id="heroSpread">4.00</span> • KISUMU, KENYA</div>
-<div class="logo-wrap" style="margin-top:12px"><div id="heroLogo" class="logo logo-oil"><span>🛢️</span></div><div><div class="bigOil" id="heroTitle">KES OIL</div><div class="font-elegant" style="font-size:18px;color:#e8c97a;margin-top:2px" id="heroSub">Crude • Premium • Live Market</div></div></div>
-<div class="price" id="midPrice">224.00 KES</div>
-<div class="sub" id="priceTime">Live Market • M-Pesa 0741097779</div>
-<div class="oil-meter"><div id="heroMeter" class="oil-meter-fill"></div></div>
-<div class="sub" style="font-size:11px" id="heroMeterText">Market Depth • Oil Flow • Live Liquidity</div>
-<div class="kpi" style="margin-top:14px"><div class="box"><label style="font-size:10px;color:var(--muted);letter-spacing:.6px;font-weight:700">AVAILABLE BALANCE</label><b id="myCash" class="font-mono" style="font-size:15px">KES 0.00</b></div><div class="box"><label style="font-size:10px;color:var(--muted);letter-spacing:.6px;font-weight:700">SHARES + LIVE P/L</label><b id="myShares" style="font-size:13px">OIL 0 • KES 0</b></div></div>
+<div id="calAdminBox" class="card hidden" style="margin-top:12px;border:2px dashed #FFD700"><h3 style="color:#FFD700">CEO Only — Update Dividend Dates</h3><div class="sub">Set the 2 dividend days for EVERY month. Example: 15 and 30 = dividends on 15th and 30th every month.</div><div class="grid2"><div><label class="sub">1st Dividend Day (1-28)</label><input id="divDay1" class="input" type="number" min="1" max="28" value="15"></div><div><label class="sub">2nd Dividend Day (1-31)</label><input id="divDay2" class="input" type="number" min="1" max="31" value="30"></div></div><button class="btn orange" style="width:100%;padding:14px" onclick="saveDividendSchedule()">Save Dividend Schedule — 2x Per Month</button>
+<div style="margin-top:16px;border-top:1px solid var(--border);padding-top:12px"><h3>Add One-Off Dividend Date (Optional)</h3><div class="sub">For special payout e.g Christmas. This adds ONE extra dividend day, it does NOT replace the 2 monthly days.</div><input id="oneOffDivDate" class="input" type="date"><input id="oneOffDivNote" class="input" placeholder="Note e.g Christmas Bonus Dividend"><button class="btn buy" style="width:100%" onclick="addOneOffDividend()">+ Add One-Off Dividend Date</button><div id="oneOffList" style="margin-top:10px"></div></div>
+<div style="margin-top:16px;border-top:1px solid var(--border);padding-top:12px"><h3>Add General Event (Optional)</h3><div class="sub">e.g Family meeting, CEO announcement. Shows on calendar for everyone.</div><input id="calEventDate" class="input" type="date"><input id="calEventText" class="input" placeholder="Event e.g Family Meeting"><button class="btn ghost" style="width:100%" onclick="addCalEvent()">+ Add Event</button><div id="calEventList" style="margin-top:10px"></div></div>
 </div>
-<div><div class="card" style="padding:12px"><div style="display:flex;justify-content:space-between;margin-bottom:8px"><span style="font-size:11px;color:var(--muted)" id="chartTitle">KES OIL LIVE CHART</span><span style="font-size:11px;color:var(--accent)">● TRADE-DRIVEN</span></div><div class="tv-wrap"><div class="tv-toolbar"><button class="tv-btn active" onclick="setTVRange('all',this)">All</button><button class="tv-btn" onclick="setTVRange(30,this)">30</button><button class="tv-btn" onclick="setTVRange(15,this)">15</button><button class="tv-btn" onclick="tvZoom(-1)">− Zoom Out</button><button class="tv-btn" onclick="tvZoom(1)">+ Zoom In</button><button class="tv-btn" onclick="tvReset()">Reset</button><span class="tv-ohlc" id="tvOhlcMini">O — • H — • L — • C —</span></div><canvas id="candleCanvas" class="tv-canvas" height="200"></canvas><div class="tv-hint">Chart updates ONLY on trade • No auto drift • Drag to scroll • Hover for OHLC</div></div></div></div>
-<div class="oil-wave-line"></div><div class="oil-wave" id="heroWave"></div>
+<div class="card" style="margin-top:12px"><h3>Upcoming Dividend Dates</h3><div id="upcomingDivs"></div></div>
 </div>
-<div class="tabs"><button id="b-trade" class="active" onclick="switchTab('trade')">Trade</button><button id="b-port" onclick="switchTab('port')">Leaderboard</button><button id="b-finance" style="background:var(--blue);color:#fff" onclick="switchTab('finance')">Finance</button><button id="b-news" onclick="switchTab('news')">News</button><button id="b-charts" onclick="switchTab('charts')">Chart</button><button id="b-company" class="adminOnly hidden" onclick="switchTab('company')">Company</button><button id="b-div" class="adminOnly hidden" onclick="switchTab('div')">Dividends</button><button id="b-equitify" class="adminOnly hidden" onclick="switchTab('equitify')">Equitify — Institution</button><button id="b-chat" onclick="switchTab('chat')">💬 Members Chat <span id="chatBadge" style="background:#FFD700;color:#000;padding:1px 7px;border-radius:10px;font-size:10px;display:none">0</span></button><button id="b-faq" onclick="switchTab('faq')">Aim &amp; Purpose</button><button id="b-about" onclick="switchTab('about')">About</button></div>
-<div id="tab-trade" class="tab"><div class="grid"><div><div class="card"><h3>My Portfolio</h3><div class="grid2"><div><div class="sub">Available Balance</div><div style="font-size:22px;font-weight:800;font-family:'JetBrains Mono',monospace" id="pCash">KES 0.00</div></div><div><div class="sub">Shares + Live P/L</div><div style="font-size:20px;font-weight:800" id="pShares">OIL 0 • KES 0</div></div></div></div><div class="card" style="margin-top:16px"><h3>Trade <span id="tradeAssetName">KES OIL</span> <span id="costLabel" class="font-mono" style="font-size:12px;color:var(--gold);text-transform:none;letter-spacing:0">Cost: KES 0</span></h3><div class="grid2"><input id="tradeQty" type="number" class="input" value="10" min="1" oninput="calcCost()"><div style="background:var(--card2);border:1px solid var(--border);border-radius:12px;padding:12px;display:flex;justify-content:space-between"><span style="font-size:11px;color:var(--muted)">Total + 0.5% Fee</span><b id="tradeCost" class="font-mono">KES 0</b></div></div><div class="grid2" style="margin-top:10px"><button class="btn btn-buy" style="padding:15px" id="buyBtn" onclick="doTrade('buy')">Buy Oil</button><button class="btn btn-sell" style="padding:15px" id="sellBtn" onclick="doTrade('sell')">Sell Oil</button></div><div class="sub" style="margin-top:8px;font-family:'Cormorant Garamond',serif;font-size:15px">Buy at Ask pushes price up • Sell at Bid pushes price down • KES COIN works EXACTLY like OIL — price moves ONLY on trades.</div></div><div class="card" style="margin-top:16px"><h3>Live Trade Feed</h3><div id="tradeFeed"></div></div></div><div><div class="card"><h3>Leaderboard — Ranked by P/L &amp; %</h3><div id="membersList"></div></div></div></div></div>
-<div id="tab-port" class="tab hidden"><div class="card"><h3>Full Leaderboard</h3><div class="sub" style="margin-bottom:10px">Ranked by Live Profit/Loss + Percentage deviation.</div><div id="membersListFull"></div></div></div>
-<div id="tab-finance" class="tab"><div class="card" style="border:2px solid #3b82f6"><h3 style="color:#60a5fa">Finance — Live Portfolio</h3><div class="finance-grid"><div class="f-box gold"><label>Available Balance</label><b id="fCash">KES 0.00</b></div><div class="f-box"><label>Total Deposited</label><b id="fTotDep" style="color:#00d395">KES 0.00</b></div><div class="f-box"><label>Total Withdrawn</label><b id="fTotWith" style="color:#ff4757">KES 0.00</b></div><div class="f-box"><label>Shares — OIL</label><b id="fShares">0</b><div class="sub">KES OIL shares held</div></div><div class="f-box"><label>Shares — KES COIN</label><b id="fSharesLace">0</b><div class="sub">KES COIN held • 150 Start • Trade-driven</div></div><div class="f-box" id="fPLBox"><label>Live P/L — Both Assets</label><b id="fLivePL">KES 0.00</b><div class="sub" id="fPLPercent">0.00% deviation</div></div><div class="f-box gold"><label>Equity (Balance + P/L)</label><b id="fEquity" style="color:#FFD700">KES 0.00</b></div></div><div class="grid2" style="margin-top:16px"><div><div class="sub">Average Buy Price — Current Asset</div><b id="fAvg">-</b></div><div><div class="sub">Current Price — Current Asset</div><b id="fCurrentPrice">224.00 KES</b></div></div></div><div class="grid" style="margin-top:16px"><div class="card" style="border:2px solid #f59e0b"><h3>Deposit — Goes to Admin</h3><div class="sub" style="margin-bottom:8px">Deposit does NOT add cash until Admin approves.</div><input id="depAmt" class="input" type="number" placeholder="Amount e.g 10000"><select id="depMethod" class="input"><option>M-Pesa to 0741097779</option><option>Cash to CEO</option></select><input id="depRef" class="input" placeholder="M-Pesa Code"><button class="btn btn-orange" style="width:100%;padding:14px" onclick="requestDeposit()">Request Deposit — Send to Admin</button><div id="myDeposits" style="margin-top:12px"></div></div><div class="card" style="border:2px solid #ff4757"><h3>Withdrawal — Goes to Admin</h3><div class="sub" style="margin-bottom:8px">Withdrawal goes to Admin. Cash deducted only when Admin approves.</div><input id="withAmt" class="input" type="number" placeholder="Amount"><input id="withPhone" class="input" placeholder="Your M-Pesa number"><button class="btn btn-ghost" style="width:100%;border-color:var(--red);color:var(--red);padding:14px" onclick="requestWithdrawal()">Request Withdrawal — Send to Admin</button><div id="myWithdrawals" style="margin-top:12px"></div></div></div></div>
-<div id="tab-news" class="tab hidden"><div class="card"><h3>News</h3><div id="adminNewsBox" class="hidden card" style="background:var(--card2);border:1px dashed var(--orange)"><div class="sub" style="color:var(--orange)">Admin Only — Publish News — Impacts Equitify + Fear</div><input id="newsTitle" class="input" placeholder="Headline e.g KES OIL Update"><input id="newsBody" class="input" placeholder="Details..."><button class="btn btn-orange" style="width:100%" onclick="publishNews()">Publish — Impacts Market</button></div><div id="newsList"></div></div></div>
-<div id="tab-charts" class="tab hidden"><div class="card"><h3>Full Chart — <span id="chartAssetLabel">KES OIL</span> <button class="btn btn-ghost" style="padding:6px;font-size:10px" onclick="resetCandles()">Reset Chart</button></h3><div class="tv-wrap"><div class="tv-toolbar"><button class="tv-btn active" onclick="setTVRange('all',this)">All</button><button class="tv-btn" onclick="setTVRange(30,this)">30 Candles</button><button class="tv-btn" onclick="setTVRange(15,this)">15 Candles</button><button class="tv-btn" onclick="tvZoom(-1)">− Zoom Out</button><button class="tv-btn" onclick="tvZoom(1)">+ Zoom In</button><button class="tv-btn" onclick="tvReset()">Reset View</button><span class="tv-ohlc" id="tvOhlcFull">O — • H — • L — • C —</span></div><canvas id="fullCandleCanvas" class="tv-canvas" height="420"></canvas><div class="tv-hint">Chart follows selected asset — OIL or KES COIN • Updates ONLY on trade</div></div></div></div>
-<div id="tab-company" class="tab hidden"><div class="grid"><div class="card" style="border-color:var(--orange)"><h3>Company Profit / Loss — CEO Only</h3><div class="row"><span>Total P/L</span><b id="totComp">0</b></div><div class="row"><span>Reinvested 50%</span><b id="totReinvest">0</b></div><div class="row"><span>Hidden Pool</span><b id="hidPool" style="color:var(--orange)">0</b></div><input id="compProfitInput" class="input" type="number" placeholder="1000000 profit or -800000 loss"><button class="btn btn-orange" style="width:100%" onclick="setCompanyProfit()">Split &amp; Move Price — Impacts All</button><button class="btn btn-ghost" style="width:100%;margin-top:8px" onclick="resetAllZero()">Reset All to Zero</button></div><div><div class="card" style="border:2px solid #00d395"><h3>Deposits — Approve Here — CEO</h3><div id="adminDeposits"></div></div><div class="card" style="margin-top:16px;border:2px solid #ff4757"><h3>Withdrawals — Approve Here — CEO</h3><div id="adminWithdrawals"></div></div><div class="card" style="margin-top:16px"><h3>Edit Names &amp; PINs</h3><div id="adminSetup"></div><button class="btn btn-ghost" style="width:100%;margin-top:8px" onclick="saveMembers()">Save Changes</button></div></div></div></div>
-<div id="tab-div" class="tab hidden"><div class="card"><h3>Dividends — CEO Only</h3><div class="row"><span>Hidden Pool</span><b id="hidPool2" style="color:var(--orange)">0</b></div><button class="btn btn-blue" style="width:100%;margin-top:10px;padding:14px" onclick="triggerDividends()">Trigger Dividends — Distribute to Available Balance</button><div class="row" style="margin-top:10px"><span>Last Payout</span><span id="lastDiv" class="sub">None yet</span></div><div class="sub" style="margin-top:8px;color:#8b93a7">Dividends distributed proportionally to shares and credited to Available Balance.</div><div id="ledger" class="sub" style="margin-top:12px;max-height:300px;overflow:auto"></div></div></div>
-<div id="tab-equitify" class="tab hidden">
-<div class="card" style="border:2px solid #FFD700"><h3 style="color:#FFD700">Equitify Inc — Institutional — Start 1000 — Can Trade OIL + KES COIN</h3><div class="sub" style="font-family:'Cormorant Garamond',serif;font-size:16px">Start: KES 1000. Equitify can now choose OIL or KES COIN. Same workflow: Research → Risk → Treasury → Committee → Admin Confirm. When Equitify buys, price pushes UP. When it sells, price pushes DOWN — just like family.</div>
-<div class="finance-grid" style="margin-top:14px"><div class="f-box gold"><label>Starting Balance</label><b id="eqStartBalDisplay">KES 1,000.00</b></div><div class="f-box gold"><label>Available Balance (Cash)</label><b id="eqCash">KES 1,000.00</b></div><div class="f-box"><label>Shares Held — OIL</label><b id="eqSharesHeld">0</b></div><div class="f-box"><label>Shares Held — KES COIN</label><b id="eqSharesLace">0</b></div><div class="f-box" id="eqLiveBox"><label>Live P/L (Auto from Market)</label><b id="eqLivePL" style="color:#00d395">KES 0.00</b><div class="sub" id="eqLivePLPct">0.00%</div></div><div class="f-box"><label>Realized P/L</label><b id="eqIncome" style="color:#00d395">KES 0.00</b></div><div class="f-box gold"><label>Total Equity</label><b id="eqEquity" style="color:#FFD700">KES 1,000.00</b></div><div class="f-box"><label>Phase</label><b id="eqPhase">ACCUMULATION</b><div class="sub" id="eqSignal">Buy Zone</div></div><div class="f-box"><label>Day Move Used</label><b id="eqMoveUsed">0.00%</b></div><div class="f-box"><label>Daily Loss Used</label><b id="eqLossUsed">KES 0</b></div></div>
-<div class="card" style="border:2px solid #00d395;margin-top:14px"><h3 style="color:#00d395">Equitify Rates — Lively</h3><div class="finance-grid" style="margin-top:12px"><div class="f-box gold"><label>Mid Price — Selected Asset</label><b id="eqRateMid">KES 0.00</b></div><div class="f-box"><label>Bid (Sell)</label><b id="eqRateBid" style="color:#ff4757">KES 0.00</b></div><div class="f-box"><label>Ask (Buy)</label><b id="eqRateAsk" style="color:#00d395">KES 0.00</b></div><div class="f-box"><label>Spread — OIL / KES COIN</label><b id="eqRateSpread">4.00 / 1.00</b></div><div class="f-box"><label>Fear Index</label><b id="eqRateFear">0</b><div class="sub" id="eqRateFearText">Calm</div></div><div class="f-box"><label>Last Update</label><b id="eqRateTime">-</b></div></div></div>
-<div class="card" style="border:2px solid #3b82f6;margin-top:14px"><h3 style="color:#60a5fa">Equitify Research — Fundamental + News Analysis</h3><div id="eqAnalysis" class="sub" style="margin-top:10px;line-height:1.9;font-size:13px">Analysing...</div><div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap"><button class="btn btn-blue" onclick="generateEquitifyAnalysis()">Refresh Analysis</button><button class="btn btn-orange" onclick="useAnalysisForProposal()">Use Analysis to Fill Proposal</button></div></div>
-<div class="grid2" style="margin-top:16px"><div><h3>1. Research &amp; Analyst — Create Proposal</h3><label style="font-size:11px;color:var(--muted)">Equitify Asset — Choose</label><select id="eqAsset" class="input"><option value="OIL">🛢️ KES OIL</option><option value="KESCOIN">🪙 KES COIN</option></select><label style="font-size:11px;color:var(--muted)">Decision</label><select id="eqMode" class="input"><option value="ACCUMULATION">ACCUMULATION — Keep price low</option><option value="SHAKEOUT">SHAKEOUT — Quick dip</option><option value="MARKUP">MARKUP — Push price up</option><option value="DISTRIBUTION">DISTRIBUTION — Sell slowly</option></select><label style="font-size:11px;color:var(--muted)">Shares</label><input id="eqQty" class="input" type="number" value="2"><label style="font-size:11px;color:var(--muted)">Analyst Reason</label><input id="eqReason" class="input" placeholder="e.g Fear is low, time to markup"><button class="btn btn-orange" style="width:100%;padding:14px" onclick="createEquitifyProposal()">Submit Proposal to Risk</button></div><div><h3>Departments + Starting Balance = 1000</h3><div class="sub" style="line-height:2"><b>Research:</b> Proposes trade + reason<br><b>Risk:</b> Checks max move 15% / max loss 5% of 1000 = 50<br><b>Treasury:</b> Checks cash / shares (Start 1000)<br><b>Committee:</b> Final institutional approval<br><b>Admin:</b> Final Confirm &amp; Fill — only then price moves + profit updates</div><label style="font-size:11px;color:var(--muted)">Equitify Starting Balance — Default 1000</label><input id="eqStartBalInput" class="input" type="number" value="1000"><button class="btn btn-orange" style="width:100%;padding:12px;margin-bottom:8px" onclick="saveEquitifyStartingBalance()">Save Starting Balance</button><div class="sub" id="eqStartBalNote">Current: KES 1,000.00</div><label style="font-size:11px;color:var(--muted)">Risk Settings</label><input id="eqMaxMove" class="input" type="number" value="15"><input id="eqMaxLossPct" class="input" type="number" value="5"><input id="eqCapitalInput" class="input" type="number" value="1000" disabled style="display:none"><button class="btn btn-ghost" style="width:100%;margin-top:8px" onclick="resetEquitifyDay()">Reset Day Counters</button><div id="eqDecisionOut" class="sub" style="margin-top:10px;line-height:1.8"></div></div></div>
+
+<div id="tab-equitify" class="tab hidden"><div class="card" style="border:2px solid #FFD700"><h3 style="color:#FFD700">Equitify Inc — Institutional — SEPARATE — Start 1000</h3><div class="sub">NOT Member 8, NOT in Leaderboard, NOT in member dividends. Own cash, shares, P/L. Workflow: Research → Risk → Treasury → Committee → Admin Fill.</div><div class="fgrid" style="margin-top:12px"><div class="fbox"><label>Available Balance — Equitify</label><b id="eqCash">KES 1,000.00</b></div><div class="fbox"><label>Shares — KES COIN</label><b id="eqShares">0</b></div><div class="fbox"><label>Live P/L — Equitify — Green = Profit / Red = Loss</label><b id="eqLivePL">KES 0.00</b><div class="sub" id="eqLivePct">0.00%</div></div><div class="fbox"><label>Realized P/L</label><b id="eqIncome">KES 0.00</b></div><div class="fbox"><label>Total Equity</label><b id="eqEquity" style="color:#FFD700">KES 1,000.00</b></div><div class="fbox"><label>Phase</label><b id="eqPhase">ACCUMULATION</b></div></div><div class="card" style="margin-top:12px;background:var(--card2)"><h3>Equitify Research</h3><div id="eqAnalysis" class="sub">Analysing...</div><div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap"><button class="btn blue" onclick="genEqAnalysis()">Refresh Analysis</button><button class="btn orange" onclick="useAnalysis()">Use Analysis to Fill Proposal</button></div></div><div class="grid2" style="margin-top:12px"><div><h3>1. Research — Create Proposal</h3><select id="eqMode" class="input"><option value="ACCUMULATION">ACCUMULATION — Keep price low</option><option value="SHAKEOUT">SHAKEOUT — Quick dip</option><option value="MARKUP">MARKUP — Push price up</option><option value="DISTRIBUTION">DISTRIBUTION — Sell slowly</option></select><input id="eqQty" class="input" type="number" value="2"><input id="eqReason" class="input" placeholder="Analyst reason"><button class="btn orange" style="width:100%;padding:14px" onclick="createEqProposal()">Submit Proposal</button></div><div><h3>Risk / Treasury / Committee</h3><div class="sub" style="line-height:2">Research proposes → Risk checks max move 15% / max loss 5% of 1000 = 50 → Treasury checks cash → Committee approves → Admin fills. Only on Fill does price move.</div><input id="eqStartBalInput" class="input" type="number" value="1000"><button class="btn orange" style="width:100%;padding:12px" onclick="saveEqStart()">Save Starting Balance</button><button class="btn ghost" style="width:100%;margin-top:8px" onclick="resetEqDay()">Reset Day Counters</button></div></div></div><div class="card" style="margin-top:12px;border:2px solid #FFD700"><h3>Equitify Proposals</h3><div id="eqPending" style="margin-top:8px"></div></div><div class="card" style="margin-top:12px"><h3>Equitify Decision Log</h3><div id="eqLog" class="sub" style="max-height:200px;overflow:auto"></div></div></div>
+
+<div id="tab-chat" class="tab hidden"><div class="card"><h3>Members Chat</h3><div class="sub">Only 8 members + CEO.</div><div id="chatBox" style="height:360px;overflow-y:auto;background:var(--card2);border:1px solid var(--border);border-radius:14px;padding:12px;margin-top:12px;display:flex;flex-direction:column;gap:8px"></div><div style="display:flex;gap:8px;margin-top:10px"><input id="chatInput" class="input" placeholder="Type message..." style="margin:0" onkeydown="if(event.key==='Enter')sendChat()"><button class="btn buy" style="min-width:92px" onclick="sendChat()">Send</button></div></div></div>
+
+<div id="tab-faq" class="tab hidden"><div class="card" style="border:1px solid #FFD700;text-align:center"><div class="pill">★ FAMILY CRYPTO ★</div><h2 style="font-family:'Playfair Display',serif;color:#FFD700;margin-top:8px">Our Aim — Build Wealth That Outlives Us</h2><div style="font-size:18px;color:#e8c97a;margin-top:6px">“For The Family, By The Family — From Kisumu To The World”</div><p class="sub">We are not chasing quick money. We are building a family system where our children learn money, ownership, discipline and patience — and where every shilling has a story, a rule, and a purpose.</p><div style="margin-top:10px"><span class="pill">❤️ FAMILY FIRST</span><span class="pill" style="background:#00d395">📈 GROW SLOW, GROW SURE</span><span class="pill" style="background:#fff">🛡️ HONEST &amp; TRANSPARENT</span></div></div><div class="card"><h3>🎯 Mission</h3><p class="sub" style="font-size:14px">To democratize ownership for ordinary Kenyans. To turn 8 founding members into 8 teachers, 8 builders, 8 examples. Every trade teaches discipline. Every dividend teaches patience. Every loss teaches wisdom.</p></div><div class="card"><h3>👁️ Vision</h3><p class="sub" style="font-size:14px">In 5 years, our family looks back and says: “We started in Kisumu with KES COIN at 200. We stayed disciplined. We built something real.” In 10 years, our children run the system better than we did.</p></div><div class="card"><h3>💎 Values</h3><p class="sub" style="font-size:14px"><b>1. Family First</b> — No member left behind.<br><b>2. Honesty</b> — Price moves only on real trades. Ledger open to all.<br><b>3. Discipline</b> — Trade your plan, not your fear.<br><b>4. Patience</b> — Wealth is built in years, not minutes.<br><b>5. Excellence</b> — Excellence • Trust • Growth.</p></div><div class="card"><h3>🤝 Promise</h3><p class="sub" style="font-size:14px">No hidden moves, no secret accounts, no pressure to buy or sell. CEO decisions are logged. Equitify is separate. Deposits need approval. Dividends are shared fairly.</p><div style="text-align:center;margin-top:10px"><button class="btn buy" onclick="switchTab('trade')">Start Trading →</button> <button class="btn ghost" onclick="switchTab('faqs')">Read FAQ →</button></div></div><div class="card" style="border:1px solid #f59e0b"><h3 style="color:#f59e0b">Important Disclosures</h3><p class="sub" style="font-size:14px">• Private members-only platform, 8 founding members. Not currently licensed by CMA as a public exchange.<br>• Trading involves risk. Trade responsibly.<br>• Based in Kisumu, Kenya. CEO DEDAN ONYANGO.<br>• Equitify is separate, not a member.</p></div></div>
+
+<div id="tab-faqs" class="tab hidden"><div class="card"><h3>Frequently Asked Questions — Family Crypto</h3><div class="sub" style="margin-bottom:12px">Tap any question to see the answer instantly.</div><div id="faqList"></div></div></div>
+
+<div id="tab-about" class="tab hidden"><div class="card" style="border:1px solid #FFD700"><h3 style="color:#FFD700">About KES Inc Trading PLC — Family Crypto</h3><div style="display:flex;gap:12px;align-items:center;margin-top:10px"><div class="coin">KES</div><div style="font-size:24px;font-weight:900;font-family:'Playfair Display',serif;color:#FFD700">KES COIN</div></div><div style="font-size:18px;color:#e8c97a">Excellence • Trust • Growth • Family Crypto</div><div class="dep" style="margin-top:12px"><b>Legal Name:</b> KES INC TRADING PLC<br><b>Brand:</b> FAMILY CRYPTO<br><b>Asset:</b> KES COIN (200 Start) — Trade-driven, no auto drift<br><b>HQ:</b> Kisumu City, Kenya<br><b>Founded:</b> 11th November 2026<br><b>Founder &amp; CEO:</b> DEDAN ONYANGO<br><b>Membership:</b> 8 Founding Members + Equitify (Separate, Start 1000)<br><b>Start:</b> KES COIN 200 (Bid 198.00 / Ask 202.00) • Spread 4.00 • Trade Fee 0.5% • Deposit Fee 1.5% • Dividend Fee 2% • Dividends 2x / Month<br><b>M-Pesa:</b> 0741097779</div><h3 style="margin-top:16px">1. Who We Are</h3><p class="sub" style="font-size:14px">KES INC TRADING PLC is a private, members-only family investment platform built in Kisumu. Ordinary families should be able to own, learn, trade and grow together — without a big bank or confusing foreign exchanges. FAMILY CRYPTO means crypto for the family, by the family.</p><h3 style="margin-top:14px">2. What Is KES COIN?</h3><p class="sub" style="font-size:14px">Starts at KES 200. Bid = what you get when you sell (198). Ask = what you pay when you buy (202). Spread 4 KES. Price does <b>NOT</b> move on its own. No robot, no auto-drift. Price moves ONLY when a real member buys/sells, Equitify trades, or CEO records real company profit/loss.</p><h3 style="margin-top:14px">3. How Trading Works</h3><p class="sub" style="font-size:14px">• Buy at Ask pushes UP • Sell at Bid pushes DOWN • Trade Fee 0.5% per trade, Deposit Fee 1.5%, Dividend Fee 2% • Live P/L = (Current - Average) x Shares — <span style="color:#00d395;font-weight:700">GREEN = Profit</span>, <span style="color:#ff4757;font-weight:700">RED = Loss</span> • Equity = Balance + Market Value of shares.</p><h3 style="margin-top:14px">4. Deposits &amp; Withdrawals</h3><p class="sub" style="font-size:14px">M-Pesa 0741097779 or Cash to CEO. Request with M-Pesa code. <b>Nothing is added until Admin approves. Deposit fee 1.5%:</b> 10,000 → 9,850. Same for withdrawals. Keep your code/screenshot. Never send to any other number.</p><h3 style="margin-top:14px">5. Company Profit, Hidden Pool &amp; Dividends — 2x Per Month</h3><p class="sub" style="font-size:14px">CEO records real profit → 50% reinvested, 50% to Hidden Pool → CEO triggers Dividends <b>ONLY on the 2 scheduled days per month</b> (default 15th & 30th, set in Calendar tab) → shared proportionally to shares held, to Available Balance. Equitify does NOT get member dividends. No random dividends.</p><h3 style="margin-top:14px">6. What Is Equitify?</h3><p class="sub" style="font-size:14px">Separate institutional trader. NOT Member 8. Own KES 1000 account, own shares, own P/L. Research → Risk (15% / 5%) → Treasury → Committee → Admin Fill. Only on Fill does price move.</p><h3 style="margin-top:14px">7. Fear, News &amp; Discipline</h3><p class="sub" style="font-size:14px">Fear rises when many sell, falls when many buy calmly. Trade your plan, not your fear. Don't chase green candles. Don't panic-sell red candles.</p><h3 style="margin-top:14px">8. Safety &amp; Rules</h3><p class="sub" style="font-size:14px">• Only 8 members + CEO. Each has private PIN. Never share PIN.<br>• Never send money except to 0741097779.<br>• All trades/deposits/withdrawals/dividends logged.<br>• Private platform, not currently licensed by CMA as public exchange. Trading involves risk.</p><h3 style="margin-top:14px">9. Our Vision</h3><p class="sub" style="font-size:14px">In 5-10 years, our family looks back and says “we started in Kisumu with KES COIN at 200, we learned, we stayed disciplined, and we built something real.” Excellence. Trust. Growth. Family Crypto.</p><div class="dep" style="margin-top:12px"><b style="color:#FFD700">Contact:</b> CEO DEDAN ONYANGO • Kisumu • M-Pesa 0741097779 • Family Crypto — For The Family, By The Family</div></div></div>
 </div>
-<div class="card" style="margin-top:16px;border:2px solid #FFD700"><h3>Equitify Institutional Proposals — Workflow — Lively</h3><div class="sub">Research → Risk → Treasury → Committee → Admin. Price + Profit + Chart all update on Admin Fill — for OIL or KES COIN.</div><div id="eqPending" style="margin-top:10px"></div></div>
-<div class="card" style="margin-top:16px"><h3>Equitify Internal Decision Log</h3><div id="eqLog" class="sub" style="max-height:200px;overflow:auto"></div></div>
-</div>
-<div id="tab-chat" class="tab hidden"><div class="card"><h3>Members Chat</h3><div class="sub">Only 8 members + CEO.</div><div id="chatBox" style="height:360px;overflow-y:auto;background:#0c1126;border:1px solid var(--border);border-radius:14px;padding:12px;margin-top:12px;display:flex;flex-direction:column;gap:8px"></div><div style="display:flex;gap:8px;margin-top:10px"><input id="chatInput" class="input" placeholder="Type message..." style="margin:0" onkeydown="if(event.key==='Enter') sendChat()"><button class="btn btn-buy" style="min-width:92px" onclick="sendChat()">Send</button></div></div></div>
-<div id="tab-faq" class="tab hidden"><div class="card" style="border:1px solid #00d395"><div class="legitTitle" style="color:#00d395">Our Aim — Building Wealth From Kisumu</div><div class="legitText">At KES INC TRADING PLC, our aim is to democratize ownership of oil wealth for ordinary Kenyans. This is a structured, long-term investment education and wealth-building platform for our 8 founding members.</div></div><div class="card" style="border:1px solid #f59e0b"><div class="legitTitle" style="color:#f59e0b">Important Disclosures</div><div class="legitText" style="font-size:14px">• Private members-only platform, 8 founding members. Not currently licensed by CMA as a public exchange.<br>• Trading involves risk. Trade responsibly.<br>• Based in Kisumu, Kenya. CEO DEDAN ONYANGO.</div></div></div>
-<div id="tab-about" class="tab hidden"><div class="card" style="border:1px solid #FFD700"><h3 style="color:#FFD700">About KES Inc Trading PLC</h3><div style="margin-top:14px;line-height:2;font-size:13px"><div style="display:flex;gap:12px;align-items:center"><div class="logo logo-oil"><span>🛢️</span></div><div class="logo logo-kes">KES</div><div style="font-size:26px;font-weight:900;font-family:'Playfair Display',serif;color:#FFD700">KES OIL x KES COIN</div></div><div class="font-elegant" style="font-size:20px;color:#e8c97a">Excellence • Trust • Growth</div><div style="margin-top:12px;padding:14px;background:#0c1126;border-radius:14px;border:1px solid #242d4d"><div><b style="color:#FFD700">Legal Name:</b> KES INC TRADING PLC</div><div><b style="color:#FFD700">Assets:</b> KES OIL (224) + KES COIN (150) — Both trade-driven, no auto drift</div><div><b style="color:#60a5fa">Headquarters:</b> Kisumu City, Kenya</div><div><b style="color:#00d395">Founded:</b> 11th November 2026</div><div><b style="color:#f59e0b">Founder &amp; CEO:</b> DEDAN ONYANGO</div><div><b style="color:#e8ecf6">Membership:</b> 8 Founding Members + Equitify Investor (Start 1000)</div><div><b style="color:#8b93a7">Starting:</b> OIL 224 (Bid 222 / Ask 226) • KES COIN 150 (Bid 149.50 / Ask 150.50)</div><div><b style="color:#8b93a7">M-Pesa:</b> 0741097779</div></div></div></div></div>
-</div>
-<script type="module">
-import { initializeApp } from "https://www.gstatic.com/firebasejs/13.2.0/firebase-app.js";
-import { getDatabase, ref, onValue, set, get } from "https://www.gstatic.com/firebasejs/13.2.0/firebase-database.js";
-const firebaseConfig = {apiKey: "AIzaSyD9t61BjdeejPfxXu4HwPzdFf_uFJB4GzA",authDomain: "kescorp.firebaseapp.com",databaseURL: "https://kescorp-default-rtdb.firebaseio.com",projectId: "kescorp",storageBucket: "kescorp.firebasestorage.app",messagingSenderId: "704374885230",appId: "1:704374885230:web:affcee8447654b1c468f7f"};
-const fbApp = initializeApp(firebaseConfig);
-const dRef = getDatabase(fbApp);
-const rootRef = ref(dRef, 'kesinc_live_v6_legit_final');
-let defaultMembers=[{name:"ADMIN - DEDAN ONYANGO CEO",pin:"0000"},{name:"Member 1",pin:"1111"},{name:"Member 2",pin:"2222"},{name:"Member 3",pin:"3333"},{name:"Member 4",pin:"4444"},{name:"Member 5",pin:"5555"},{name:"Member 6",pin:"6666"},{name:"Member 7",pin:"7777"}];
-let db={members:defaultMembers,accounts:{},mid:224,totComp:0,totReinvest:0,hidden:0,news:[],ledger:[],deposits:[],withdrawals:[],candles:[],kesCoinCandles:[],fear:0, chat:[], equitify:{phase:'ACCUMULATION',dayOpen:224,moveUsed:0,proposals:[],startCash:1000,log:["EQUITIFY INC - Start 1000 - Institutional"]}};
-let current=null, isSyncing=false;
-let saveTimer=null, pendingSave=false;
-let currentAsset='OIL';
-let assets={OIL:{name:'KES OIL',spread:4.00},KESCOIN:{name:'KES COIN',price:150,spread:1.00}};
-function getMid(){return currentAsset==='OIL'?db.mid:assets.KESCOIN.price;}
-function getBid(){return getMid()-(assets[currentAsset].spread/2);}
-function getAsk(){return getMid()+(assets[currentAsset].spread/2);}
-function getMidFor(a){return a==='OIL'?db.mid:assets.KESCOIN.price;}
-function getBidFor(a){return getMidFor(a)-(assets[a].spread/2);}
-function getAskFor(a){return getMidFor(a)+(assets[a].spread/2);}
-function getCandlesFor(a){
-  if(a==='OIL') return db.candles||[];
-  if(!db.kesCoinCandles || !db.kesCoinCandles.length){
-    if(db.laceCandles && db.laceCandles.length){ db.kesCoinCandles=db.laceCandles; return db.kesCoinCandles; }
-    let arr=[]; let lp=assets.KESCOIN.price||150; let base=new Date(2026,10,11);
-    for(let i=29;i>=0;i--){ let d=new Date(base); d.setDate(base.getDate()-i); let open=lp; let ch=(Math.random()-0.48)*0.6; let close=Math.max(10,open+ch); arr.push({t:d.getTime(),o:open,h:Math.max(open,close)+0.4,l:Math.max(10,Math.min(open,close)-0.4),c:close}); lp=close; }
-    db.kesCoinCandles=arr; return arr;
+
+<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
+<script>
+// ===== FINAL - START 200 / SPREAD 4 / DEPOSIT 1.5% / P/L RED-GREEN / DIVIDENDS 2x MONTH + CALENDAR =====
+const START_PRICE = 200;
+const SPREAD = 4;
+const DEPOSIT_FEE = 0.015;
+const TRADE_FEE = 0.005;
+const MEMBERS = [
+  {name:"ADMIN - DEDAN ONYANGO CEO",pin:"0000"},
+  {name:"Member 1",pin:"1111"},{name:"Member 2",pin:"2222"},
+  {name:"Member 3",pin:"3333"},{name:"Member 4",pin:"4444"},
+  {name:"Member 5",pin:"5555"},{name:"Member 6",pin:"6666"},
+  {name:"Member 7",pin:"7777"}
+];
+const FAQS = [
+["What is KES COIN?","Family asset. Starts at KES 200, Bid 198.00 / Ask 202.00, Spread 4.00. Price moves ONLY when someone really trades — no auto drift."],
+["How do I buy?","Trade tab → quantity → Buy. You buy at Ask (202 at start). Balance must cover total + 0.5% trade fee. Buying pushes price up."],
+["How do I sell?","Trade tab → quantity → Sell. You sell at Bid (198 at start). Only sell what you own. Selling pushes price down."],
+["What is Bid / Ask / Spread?","Bid = you get when selling (198 at start). Ask = you pay when buying (202 at start). Mid = 200. Spread = Ask - Bid = 4.00 bob."],
+["What are fees?","Trade fee 0.5% per trade, Deposit fee 1.5%, Dividend fee 2%. Example: Deposit 10,000 → you get 9,850, fee 150 to Company."],
+["How do I deposit?","Finance → Deposit → M-Pesa 0741097779 → enter M-Pesa code → Request. Cash added ONLY when Admin approves. Fee 1.5% deducted on approval."],
+["How do I withdraw?","Finance → Withdrawal → amount + M-Pesa number → Request. Admin approves, then cash deducted."],
+["Why is deposit not showing?","It stays PENDING until CEO approves in Company tab."],
+["What is Live P/L?","(Current Price - Average Buy Price) x Shares. GREEN = profit, RED = loss."],
+["What is Equity?","Balance + Market Value of shares. Example: 5000 + 10 x 200 = 7000."],
+["When are Dividends?","ONLY 2x per month — default 15th & 30th. CEO sets dates in Calendar tab. Button is BLOCKED on other days. No random dividends."],
+["How do I see dividend dates?","Tap Calendar tab — GOLD days = Dividend days. Everyone can see it, only CEO can change it."],
+["What are Dividends?","Company profit → 50% to Hidden Pool → CEO triggers Dividends on scheduled day → shared by shares, to Available Balance. Equitify excluded."],
+["What is Equitify?","Separate institution, NOT Member 8. Own KES 1000 account, own P/L. Research → Risk → Treasury → Committee → Admin Fill."],
+["What is Fear Index?","Rises when many sell, falls when many buy calmly. Sentiment only, not a buy/sell signal alone."],
+["How do I read chart?","Green candle = up, Red candle = down. Top = High, Bottom = Low, Body = Open to Close. Right = price, Bottom = time."],
+["Can I lose money?","Yes. Trading involves risk. Only trade money you can hold long-term. If P/L is RED, you are in loss. If GREEN, you are in profit."],
+["I forgot PIN?","Ask CEO DEDAN ONYANGO. CEO can reset in Company → Edit Names & PINs. Never share PIN."],
+["Is this licensed by CMA?","No. Private members-only platform, not currently licensed as public exchange. Education + family wealth-building."],
+["What number do I send money to?","Only M-Pesa 0741097779. Any other number is a scam — tell CEO."],
+["How do I change theme?","Top right → Dark / White. Saved on your phone."],
+["How do I contact CEO?","M-Pesa 0741097779, Members Chat, or in person in Kisumu."]
+];
+let current = null;
+let price = START_PRICE;
+let candles = [];
+let db = { accounts:{}, deposits:[], withdrawals:[], news:[], ledger:[], chat:[], totComp:0, totReinvest:0, hidden:0, fear:0, equitify:{phase:'ACCUMULATION',startCash:1000,proposals:[],log:["EQUITIFY Start 1000 - SEPARATE"]}, eqAcc:{bal:1000,shares:0,avg:0,realized:0}, dividendSchedule:{day1:15, day2:30}, dividendOneOffs:[], calEvents:[], dividendHistory:[] };
+let tv = {visible:30, offset:0, hover:-1, crossX:-1, crossY:-1, dragging:false, dragStartX:0, dragStartOffset:0};
+let calView = new Date(); calView.setDate(1);
+let fbRef = null, saving = false, chartQueued = false, fbOK = false;
+
+const $ = id => document.getElementById(id);
+const fmt = n => 'KES '+Number(n||0).toLocaleString('en-KE',{minimumFractionDigits:2,maximumFractionDigits:2});
+const bid = () => price - SPREAD/2, ask = () => price + SPREAD/2;
+function plColor(n){ return n>=0 ? '#00d395' : '#ff4757'; }
+function setPL(el, val){ if(!el) return; el.textContent = fmt(val); el.style.color = plColor(val); }
+function dateKey(d){ return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+function fmtDate(d){ return d.toLocaleDateString('en-KE',{weekday:'short', day:'numeric', month:'short', year:'numeric'}); }
+
+// ===== DIVIDEND SCHEDULE - 2x PER MONTH =====
+function getDividendSchedule(){ if(!db.dividendSchedule) db.dividendSchedule={day1:15, day2:30}; return db.dividendSchedule; }
+function isDividendDay(d){
+  let s=getDividendSchedule();
+  if(d.getDate()===s.day1 || d.getDate()===s.day2) return true;
+  let k=dateKey(d);
+  if((db.dividendOneOffs||[]).some(x=>x.date===k)) return true;
+  return false;
+}
+function getNextDividend(fromDate){
+  let base = fromDate ? new Date(fromDate) : new Date();
+  base.setHours(0,0,0,0);
+  for(let i=0;i<62;i++){
+    let d=new Date(base); d.setDate(base.getDate()+i);
+    if(isDividendDay(d)) return d;
   }
-  return db.kesCoinCandles;
+  return null;
 }
-function updateLaceUI(){
-  let b=document.getElementById('laceBid'); if(b) b.textContent=getBid().toFixed(2);
-  let m=document.getElementById('laceMid'); if(m) m.textContent=getMid().toFixed(2);
-  let a=document.getElementById('laceAsk'); if(a) a.textContent=getAsk().toFixed(2);
-  let s=document.getElementById('laceSpread'); if(s) s.textContent=assets[currentAsset].spread.toFixed(2);
-  let hs=document.getElementById('heroSpread'); if(hs) hs.textContent=assets[currentAsset].spread.toFixed(2);
-  let b1=document.getElementById('bid1'); if(b1) b1.textContent=getBid().toFixed(2);
-  let a1=document.getElementById('ask1'); if(a1) a1.textContent=getAsk().toFixed(2);
-  let mp=document.getElementById('midPrice'); if(mp) mp.textContent=getMid().toFixed(2)+' KES';
-  let fcp=document.getElementById('fCurrentPrice'); if(fcp) fcp.textContent=getMid().toFixed(2)+' KES';
-  let cal=document.getElementById('chartAssetLabel'); if(cal) cal.textContent=assets[currentAsset].name;
+function getDivCountThisMonth(){
+  let now=new Date(); let y=now.getFullYear(), m=now.getMonth();
+  let paid=(db.dividendHistory||[]).filter(h=>{ let d=new Date(h.date); return d.getFullYear()===y && d.getMonth()===m; }).length;
+  return paid;
 }
-window.switchAsset=function(a){
-  currentAsset=a;
-  let bO=document.getElementById('assetBtnOIL'); let bK=document.getElementById('assetBtnKESCOIN');
-  if(bO) bO.classList.toggle('active', a==='OIL');
-  if(bK) bK.classList.toggle('active', a==='KESCOIN');
-  let hl=document.getElementById('heroAssetLabel'); if(hl) hl.textContent=assets[a].name;
-  let ht=document.getElementById('heroTitle'); if(ht) ht.textContent=assets[a].name;
-  let hsub=document.getElementById('heroSub'); if(hsub) hsub.textContent=a==='OIL'?'Crude • Premium • Live Market':'Kenya Shilling Coin • Digital • Trade-Driven';
-  let ct=document.getElementById('chartTitle'); if(ct) ct.textContent=assets[a].name+' LIVE CHART';
-  let tan=document.getElementById('tradeAssetName'); if(tan) tan.textContent=assets[a].name;
-  let bb=document.getElementById('buyBtn'); if(bb) bb.textContent=a==='OIL'?'Buy Oil':'Buy KES COIN';
-  let sb=document.getElementById('sellBtn'); if(sb) sb.textContent=a==='OIL'?'Sell Oil':'Sell KES COIN';
-  let hero=document.getElementById('priceHero'); if(hero) hero.className='price-hero'+(a==='KESCOIN'?' kescoin':'');
-  let hlgo=document.getElementById('heroLogo'); if(hlgo){ hlgo.className='logo '+(a==='OIL'?'logo-oil':'logo-kes'); hlgo.innerHTML=a==='OIL'?'<span>🛢️</span>':'KES'; }
-  let meter=document.getElementById('heroMeter'); if(meter) meter.className=a==='OIL'?'oil-meter-fill':'coin-meter-fill';
-  let mtext=document.getElementById('heroMeterText'); if(mtext) mtext.textContent=a==='OIL'?'Market Depth • Oil Flow • Live Liquidity':'Coin Supply • KES Strength • Live Liquidity';
-  let wave=document.getElementById('heroWave'); if(wave) wave.className=a==='OIL'?'oil-wave':'coin-wave';
-  let stage=document.getElementById('animStage'); if(stage) stage.innerHTML=a==='OIL'?'<div class="oil-drop" style="right:28px"></div><div class="oil-drop2" style="right:58px"></div>':'<div class="coin-float" style="right:28px">KES</div><div class="coin-float2" style="right:82px">K</div>';
-  tvState.offset=0; tvState.hover=-1; tvState.crossX=-1;
-  getCandlesFor(a);
-  updateLaceUI(); livelyUpdate();
-  setTimeout(()=>{ drawCandles('candleCanvas'); drawCandles('fullCandleCanvas'); },30);
-};
-function saveFast(){ pendingSave=true; window.lastLocalSave=Date.now(); if(saveTimer) clearTimeout(saveTimer); saveTimer=setTimeout(()=>{ if(!pendingSave) return; pendingSave=false; isSyncing=true; set(rootRef, db).then(()=>{isSyncing=false;}).catch(()=>{isSyncing=false;}); }, 350); }
-let chartRAF=null, lastChartDraw=0;
-function drawChartsThrottled(){ let now=Date.now(); if(now-lastChartDraw<120) { if(chartRAF) return; chartRAF=setTimeout(()=>{chartRAF=null; lastChartDraw=Date.now(); try{drawCandles('candleCanvas');}catch(e){} try{ if(!document.getElementById('tab-charts').classList.contains('hidden')) drawCandles('fullCandleCanvas'); }catch(e){} },120); return; } lastChartDraw=now; if(chartRAF) return; chartRAF=requestAnimationFrame(()=>{ chartRAF=null; try{drawCandles('candleCanvas');}catch(e){} try{ if(!document.getElementById('tab-charts').classList.contains('hidden')) drawCandles('fullCandleCanvas'); }catch(e){} }); }
-function livelyUpdate(){ try{ updateEquitifyLiveProfit(); }catch(e){} try{renderAllInstant();}catch(e){} drawChartsThrottled(); }
-function updateEquitifyLiveProfit(){ if(!db.accounts[8]) return; let acc=db.accounts[8]; let start=db.equitify?.startCash||1000; let h=acc.holdings||{OIL:acc.shares||0,KESCOIN:0}; let livePL = h.OIL*(db.mid-(acc.avgOIL||acc.avg||0)) + h.KESCOIN*(assets.KESCOIN.price-(acc.avgKESCOIN||0)); let equity = acc.bal + h.OIL*db.mid + h.KESCOIN*assets.KESCOIN.price; db.equitify.livePL=livePL; db.equitify.equity=equity; db.equitify.totalProfit=(acc.realizedPL||0)+livePL; db.equitify.lossUsed=Math.max(0,start-equity); }
-let tvState={offset:0, visible:30, hover:-1, crossX:-1, crossY:-1, dragging:false, dragStartX:0, dragStartOffset:0};
-window.tvZoom=function(dir){ if(dir>0) tvState.visible=Math.max(8, tvState.visible-4); else tvState.visible=Math.min(80, tvState.visible+6); drawChartsThrottled(); };
-window.tvReset=function(){ tvState.offset=0; tvState.visible=30; tvState.hover=-1; drawChartsThrottled(); };
-window.setTVRange=function(n,btn){ document.querySelectorAll('.tv-btn').forEach(b=>{ if(b.textContent.includes('Candles')||b.textContent==='All') b.classList.remove('active'); }); if(btn) btn.classList.add('active'); if(n==='all'){ let len=getCandlesFor(currentAsset).length; tvState.visible=Math.max(30,len); tvState.offset=0; } else { tvState.visible=n; tvState.offset=0; } drawChartsThrottled(); };
-function attachTVEvents(){
-  ['candleCanvas','fullCandleCanvas'].forEach(id=>{
-    let c=document.getElementById(id); if(!c||c.dataset.tvAttached) return; c.dataset.tvAttached='1';
-    c.addEventListener('wheel', e=>{ e.preventDefault(); if(e.deltaY<0) tvState.visible=Math.max(8, tvState.visible-2); else tvState.visible=Math.min(90, tvState.visible+2); drawChartsThrottled(); }, {passive:false});
-    c.addEventListener('mousedown', e=>{ tvState.dragging=true; tvState.dragStartX=e.clientX; tvState.dragStartOffset=tvState.offset; tvState.crossX=e.offsetX; });
-    window.addEventListener('mousemove', e=>{ if(!tvState.dragging) return; let rect=c.getBoundingClientRect(); if(e.clientX<rect.left||e.clientX>rect.right) return; let dx=e.clientX - tvState.dragStartX; let perPx = tvState.visible / (rect.width-110); let total=getCandlesFor(currentAsset).length; tvState.offset=Math.max(0, Math.min(Math.max(0, total - tvState.visible), tvState.dragStartOffset - Math.round(dx * perPx * 0.6))); drawChartsThrottled(); });
-    window.addEventListener('mouseup', ()=>{ tvState.dragging=false; });
-    c.addEventListener('mousemove', e=>{ let rect=c.getBoundingClientRect(); tvState.crossX=e.clientX-rect.left; tvState.crossY=e.clientY-rect.top; let pl=52, pr=70, cw=rect.width-pl-pr; let idx=Math.floor((tvState.crossX-pl) / (cw / tvState.visible)); let total=getCandlesFor(currentAsset).length; let start=Math.max(0, total - tvState.visible - tvState.offset); tvState.hover = start + idx; if(tvState.hover<0||tvState.hover>=total) tvState.hover=-1; drawChartsThrottled(); });
-    c.addEventListener('mouseleave', ()=>{ tvState.hover=-1; tvState.crossX=-1; drawChartsThrottled(); });
-    c.addEventListener('touchstart', e=>{ tvState.dragging=true; tvState.dragStartX=e.touches[0].clientX; tvState.dragStartOffset=tvState.offset; }, {passive:true});
-    c.addEventListener('touchmove', e=>{ if(!tvState.dragging) return; let rect=c.getBoundingClientRect(); let dx=e.touches[0].clientX - tvState.dragStartX; let perPx = tvState.visible / (rect.width-110); let total=getCandlesFor(currentAsset).length; tvState.offset=Math.max(0, Math.min(Math.max(0, total - tvState.visible), tvState.dragStartOffset - Math.round(dx * perPx * 0.6))); let touch=e.touches[0]; tvState.crossX=touch.clientX-rect.left; tvState.crossY=touch.clientY-rect.top; let idx=Math.floor((tvState.crossX-52)/((rect.width-122)/tvState.visible)); let start=Math.max(0, total - tvState.visible - tvState.offset); tvState.hover=start+idx; drawChartsThrottled(); }, {passive:true});
-    c.addEventListener('touchend', ()=>{ tvState.dragging=false; });
-    c.addEventListener('click', e=>{ let rect=c.getBoundingClientRect(); let x=e.clientX-rect.left; let idx=Math.floor((x-52)/((rect.width-122)/tvState.visible)); let total=getCandlesFor(currentAsset).length; let start=Math.max(0, total - tvState.visible - tvState.offset); let h=start+idx; if(h>=0&&h<total){ tvState.hover=h; drawChartsThrottled(); } });
-  });
+function updateDividendUI(){
+  let today=new Date(); let next=getNextDividend(today);
+  let isToday=isDividendDay(today);
+  let count=getDivCountThisMonth();
+  let s=getDividendSchedule();
+  let nextText=next ? fmtDate(next) : '-';
+  let daysLeft=next ? Math.ceil((next - new Date(today.setHours(0,0,0,0)))/86400000) : 0;
+  if(daysLeft===0) daysLeft=0;
+  let rule=`Dividends ONLY on ${s.day1}th & ${s.day2}nd every month` + ((db.dividendOneOffs||[]).length?` + ${(db.dividendOneOffs||[]).length} one-off date(s)` : '');
+  let els=[['nextDivHero', nextText + (isToday?' — 🎉 TODAY! Tap Dividends to trigger':' — in '+daysLeft+' day(s)')], ['nextDivSide', nextText + (isToday?' — TODAY!':'')], ['nextDivLogin', '📅 Next Dividend: '+nextText], ['nextDivDiv', nextText], ['todayDivCheck', isToday?'✅ YES — Today is Dividend Day':'❌ No — Not a dividend day'], ['divCountMonth', count+' / 2'], ['calNextDiv', nextText], ['calDaysLeft', isToday?'TODAY 🎉':daysLeft+' days'], ['calDivCount', count+' / 2'], ['divRuleText', rule]];
+  els.forEach(([id,txt])=>{ let el=$(id); if(el) el.textContent=txt; });
 }
-window.setTheme=(t)=>{document.documentElement.setAttribute('data-theme',t); localStorage.setItem('kes_theme',t); document.getElementById('themeSelect').value=t;};
-let savedTheme=localStorage.getItem('kes_theme')||'midnight'; document.documentElement.setAttribute('data-theme',savedTheme); setTimeout(()=>{let s=document.getElementById('themeSelect'); if(s) s.value=savedTheme;},100);
-async function init(){
-  const snap=await get(rootRef);
-  if(!snap.exists()){
-    db.accounts={}; db.members.forEach((m,i)=>{db.accounts[i]={bal:0,shares:0,avg:0,totDep:0,totWith:0,realizedPL:0,holdings:{OIL:0,KESCOIN:0},avgOIL:0,avgKESCOIN:0,realizedKESCOIN:0}});
-    db.accounts[8]={bal:1000,shares:0,avg:0,totDep:0,totWith:0,realizedPL:0,holdings:{OIL:0,KESCOIN:0},avgOIL:0,avgKESCOIN:0,realizedKESCOIN:0};
-    let price=224; let base=new Date(2026,10,11);
-    db.candles=[]; for(let i=29;i>=0;i--){let d=new Date(base); d.setDate(base.getDate()-i); let open=price; let ch=(Math.random()-0.48)*1.8; let close=Math.max(1,open+ch); let high=Math.max(open,close)+Math.random()*1.2; let low=Math.min(open,close)-Math.random()*1.2; low=Math.max(1,low); db.candles.push({t:d.getTime(),o:open,h:high,l:low,c:close}); price=close;} db.mid=price;
-    db.kesCoinCandles=[]; let lp=150; for(let i=29;i>=0;i--){let d=new Date(base); d.setDate(base.getDate()-i); let open=lp; let ch=(Math.random()-0.48)*0.6; let close=Math.max(10,open+ch); let high=Math.max(open,close)+0.4; let low=Math.max(10,Math.min(open,close)-0.4); db.kesCoinCandles.push({t:d.getTime(),o:open,h:high,l:low,c:close}); lp=close;} assets.KESCOIN.price=lp;
-    db.ledger=["KES OIL x KES COIN - Built by DEDAN ONYANGO CEO - Kisumu - Equitify Start 1000 - KES COIN 150 - Trade-driven only"];
-    await set(rootRef, db);
+function saveDividendSchedule(){
+  if(current!==0) return alert('CEO ONLY');
+  let d1=parseInt($('divDay1').value,10), d2=parseInt($('divDay2').value,10);
+  if(!d1||d1<1||d1>28) return alert('1st day must be 1-28');
+  if(!d2||d2<1||d2>31) return alert('2nd day must be 1-31');
+  if(d1===d2) return alert('Pick 2 different days');
+  db.dividendSchedule={day1:d1, day2:d2};
+  db.ledger.push(`${new Date().toLocaleTimeString()} CEO UPDATED DIVIDEND SCHEDULE to ${d1}th & ${d2}nd every month`);
+  render(); renderCalendar(); saveToFirebase();
+  alert(`✅ Dividend schedule saved! Dividends will be ONLY on ${d1}th & ${d2}nd every month.\n\nMembers will see GOLD days in Calendar.`);
+}
+function addOneOffDividend(){
+  if(current!==0) return alert('CEO ONLY');
+  let date=$('oneOffDivDate').value; let note=$('oneOffDivNote').value.trim()||'One-off Dividend';
+  if(!date) return alert('Pick a date');
+  if(!db.dividendOneOffs) db.dividendOneOffs=[];
+  if(db.dividendOneOffs.some(x=>x.date===date)) return alert('That date already added');
+  db.dividendOneOffs.push({date, note});
+  db.ledger.push(`${new Date().toLocaleTimeString()} CEO ADDED ONE-OFF DIVIDEND ${date} - ${note}`);
+  $('oneOffDivDate').value=''; $('oneOffDivNote').value='';
+  render(); renderCalendar(); saveToFirebase(); alert('✅ One-off dividend added: '+date);
+}
+function deleteOneOff(date){
+  if(current!==0) return alert('CEO ONLY');
+  db.dividendOneOffs=(db.dividendOneOffs||[]).filter(x=>x.date!==date);
+  render(); renderCalendar(); saveToFirebase();
+}
+function addCalEvent(){
+  if(current!==0) return alert('CEO ONLY');
+  let date=$('calEventDate').value; let text=$('calEventText').value.trim(); if(!date||!text) return alert('Pick date + event text');
+  if(!db.calEvents) db.calEvents=[];
+  db.calEvents.push({date, text});
+  $('calEventDate').value=''; $('calEventText').value='';
+  render(); renderCalendar(); saveToFirebase(); alert('✅ Event added');
+}
+function deleteCalEvent(idx){
+  if(current!==0) return alert('CEO ONLY');
+  db.calEvents.splice(idx,1); render(); renderCalendar(); saveToFirebase();
+}
+// ===== CALENDAR =====
+function changeMonth(delta){ calView.setMonth(calView.getMonth()+delta); renderCalendar(); }
+function goTodayCal(){ calView=new Date(); calView.setDate(1); renderCalendar(); }
+function renderCalendar(){
+  let title=$('calTitle'); if(!title) return;
+  let y=calView.getFullYear(), m=calView.getMonth();
+  title.textContent=calView.toLocaleDateString('en-KE',{month:'long', year:'numeric'});
+  let first=new Date(y,m,1); let startDay=first.getDay();
+  let daysInMonth=new Date(y,m+1,0).getDate();
+  let today=new Date(); today.setHours(0,0,0,0);
+  let grid=$('calGrid'); if(!grid) return;
+  let html='';
+  for(let i=0;i<startDay;i++) html+=`<div class="cal-day other"></div>`;
+  for(let d=1;d<=daysInMonth;d++){
+    let date=new Date(y,m,d); let k=dateKey(date);
+    let isToday=date.getTime()===today.getTime();
+    let isDiv=date.getDate()===getDividendSchedule().day1 || date.getDate()===getDividendSchedule().day2 || (db.dividendOneOffs||[]).some(x=>x.date===k);
+    let oneOff=(db.dividendOneOffs||[]).find(x=>x.date===k);
+    let events=(db.calEvents||[]).filter(x=>x.date===k);
+    let cls='cal-day'+(isToday?' today':'')+(isDiv?' dividend':'');
+    html+=`<div class="${cls}"><b>${d}</b>${isToday?'<div style="font-size:10px;font-weight:800">● TODAY</div>':''}${isDiv?`<div style="font-size:10px">💰 DIVIDEND${oneOff?' • '+oneOff.note:''}</div>`:''}${events.map(e=>`<div style="font-size:10px">📌 ${e.text}</div>`).join('')}</div>`;
   }
-  onValue(rootRef, s=>{
-    if(!s.exists()) return; if(isSyncing) return; if(window.lastLocalSave && Date.now()-window.lastLocalSave < 600) return;
-    db=s.val(); if(!db.accounts) db.accounts={}; if(!db.deposits) db.deposits=[]; if(!db.withdrawals) db.withdrawals=[]; if(!db.news) db.news=[]; if(!db.ledger) db.ledger=[]; if(!db.candles) db.candles=[]; if(!db.kesCoinCandles || !db.kesCoinCandles.length){ if(db.laceCandles && db.laceCandles.length) db.kesCoinCandles=db.laceCandles; else { getCandlesFor('KESCOIN'); } } if(!db.chat) db.chat=[]; if(!db.equitify) db.equitify={phase:'ACCUMULATION',dayOpen:db.mid,moveUsed:0,proposals:[],startCash:1000,log:[]}; if(!db.equitify.proposals) db.equitify.proposals=[]; if(db.equitify.startCash===undefined) db.equitify.startCash=1000;
-    Object.keys(db.accounts).forEach(k=>{ let a=db.accounts[k]; if(a.realizedPL===undefined) a.realizedPL=0; if(!a.holdings) a.holdings={OIL:a.shares||0,KESCOIN:0}; if(a.holdings.LACE!==undefined && a.holdings.KESCOIN===undefined){ a.holdings.KESCOIN=a.holdings.LACE; delete a.holdings.LACE; } if(a.avgKESCOIN===undefined) a.avgKESCOIN=a.avgLACE||0; if(a.avgOIL===undefined) a.avgOIL=a.avg||0; if(a.realizedKESCOIN===undefined) a.realizedKESCOIN=a.realizedLACE||0; });
-    renderMembers(); if(current!==null) livelyUpdate(); document.getElementById('fbStatus').textContent='● Live';
-  });
-}
-function fmt(n){return 'KES '+Number(n).toLocaleString('en-KE',{minimumFractionDigits:2,maximumFractionDigits:2})}
-function renderMembers(){let sel=document.getElementById('memberSelect'); if(sel) sel.innerHTML=db.members.slice(0,8).map((m,i)=>`<option value="${i}">${i+1}. ${m.name}</option>`).join(''); let setup=document.getElementById('adminSetup'); if(setup) setup.innerHTML=db.members.slice(0,8).map((m,i)=>`<div class="grid2"><input id="mname_${i}" value="${m.name}"><input id="mpin_${i}" type="password" value="${m.pin}"></div>`).join('');}
-window.saveMembers=()=>{if(current!==0)return; let newM=[]; for(let i=0;i<8;i++){let n=document.getElementById(`mname_${i}`).value.trim(); let p=document.getElementById(`mpin_${i}`).value.trim(); newM.push({name:n,pin:p}); if(!db.accounts[i])db.accounts[i]={bal:0,shares:0,avg:0,totDep:0,totWith:0,realizedPL:0,holdings:{OIL:0,KESCOIN:0},avgOIL:0,avgKESCOIN:0,realizedKESCOIN:0}} db.members=newM; livelyUpdate(); saveFast();}
-window.doLogin=()=>{let idx=parseInt(document.getElementById('memberSelect').value); let pin=document.getElementById('pinInput').value.trim(); if(db.members[idx].pin!==pin)return alert('Wrong PIN'); current=idx; document.getElementById('login').classList.add('hidden'); document.getElementById('app').classList.remove('hidden'); document.getElementById('whoBadge').textContent=db.members[idx].name+(idx===0?' (CEO)':''); document.getElementById('b-company').classList.toggle('hidden', idx!==0); document.getElementById('b-div').classList.toggle('hidden', idx!==0); document.getElementById('b-equitify').classList.toggle('hidden', idx!==0); document.getElementById('adminNewsBox').classList.toggle('hidden', idx!==0); attachTVEvents(); getCandlesFor(currentAsset); updateLaceUI(); livelyUpdate(); setTimeout(()=>{drawCandles('candleCanvas');},100);}
-window.logout=()=>{current=null; document.getElementById('login').classList.remove('hidden'); document.getElementById('app').classList.add('hidden'); document.getElementById('whoBadge').textContent='Not logged'; document.getElementById('pinInput').value='';}
-window.switchTab=(t)=>{
-  if((t==='company'||t==='div'||t==='equitify')&&current!==0){alert('CEO ONLY - DEDAN ONYANGO');return;}
-  document.querySelectorAll('.tab').forEach(el=>el.classList.add('hidden')); document.getElementById('tab-'+t).classList.remove('hidden'); document.querySelectorAll('.tabs button').forEach(b=>{ if(!b.classList.contains('asset-tab') && !b.classList.contains('asset-tab-kes')) b.classList.remove('active'); }); document.getElementById('b-'+t).classList.add('active');
-  if(t==='charts') setTimeout(()=>{attachTVEvents(); drawCandles('fullCandleCanvas');},30);
-  if(t==='equitify') setTimeout(()=>{generateEquitifyAnalysis();},30);
-  if(t==='chat') setTimeout(()=>{renderChat();},30);
-}
-window.calcCost=()=>{let q=Number(document.getElementById('tradeQty').value||0); let cost=q*getMid()*1.005; let el=document.getElementById('tradeCost'); if(el) el.textContent=fmt(cost); let cl=document.getElementById('costLabel'); if(cl) cl.textContent='Cost: '+fmt(cost)+' • '+currentAsset+' @ Ask '+getAsk().toFixed(2);}
-function calcLivePL(acc){
-  if(!acc) return {livePL:0, percent:0, equity:0, costBasis:0, marketValue:0, totalPL:0};
-  let holdings=acc.holdings||{OIL:acc.shares||0,KESCOIN:0};
-  let costOIL=holdings.OIL*(acc.avgOIL||acc.avg||0); let valOIL=holdings.OIL*db.mid;
-  let costKES=holdings.KESCOIN*(acc.avgKESCOIN||0); let valKES=holdings.KESCOIN*assets.KESCOIN.price;
-  let costBasis=costOIL+costKES; let marketValue=valOIL+valKES;
-  let livePL=marketValue-costBasis; let percent=costBasis>0?(livePL/costBasis)*100:0;
-  let totalPL=livePL+(acc.realizedPL||0); let equity=acc.bal+livePL; let totalEquity=acc.bal+marketValue;
-  return {livePL, totalPL, percent, equity, totalEquity, costBasis, marketValue};
-}
-window.requestDeposit=()=>{
-  let amt=parseFloat(document.getElementById('depAmt').value); if(!amt||amt<=0){alert('Enter amount');return;}
-  let dep={id:Date.now(),memberIdx:current,memberName:db.members[current].name,amount:amt,method:document.getElementById('depMethod').value,ref:document.getElementById('depRef').value.trim(),status:'PENDING',time:Date.now(),timeStr:new Date().toLocaleString()};
-  if(!db.deposits) db.deposits=[]; db.deposits.push(dep); db.ledger.push(`${new Date().toLocaleTimeString()} REQUEST DEPOSIT ${fmt(amt)} by ${dep.memberName} - WAITING ADMIN APPROVAL`);
-  document.getElementById('depAmt').value=''; document.getElementById('depRef').value=''; livelyUpdate(); saveFast(); alert(`Deposit request sent to Admin! KES ${amt.toLocaleString()} will be added ONLY when Admin approves.`);
-}
-window.requestWithdrawal=()=>{
-  let amt=parseFloat(document.getElementById('withAmt').value); let phone=document.getElementById('withPhone').value.trim(); if(!amt||amt<=0){alert('Enter amount');return;} if(!phone){alert('Enter M-Pesa');return;}
-  let acc=db.accounts[current]; if(amt>acc.bal){alert('Insufficient '+fmt(acc.bal));return;}
-  let w={id:Date.now(),memberIdx:current,memberName:db.members[current].name,amount:amt,phone:phone,status:'PENDING',time:Date.now(),timeStr:new Date().toLocaleString()};
-  if(!db.withdrawals) db.withdrawals=[]; db.withdrawals.push(w); db.ledger.push(`${new Date().toLocaleTimeString()} REQUEST WITHDRAWAL ${fmt(amt)} by ${w.memberName} - WAITING ADMIN APPROVAL`);
-  document.getElementById('withAmt').value=''; document.getElementById('withPhone').value=''; livelyUpdate(); saveFast(); alert(`Withdrawal request sent to Admin! Waiting approval.`);
-}
-window.approveDeposit=(id)=>{ if(current!==0)return alert('ADMIN ONLY'); let dep=db.deposits.find(d=>d.id===id); if(!dep||dep.status=='COMPLETED')return; let acc=db.accounts[dep.memberIdx]; let fee=dep.amount*0.01, net=dep.amount-fee; acc.bal+=net; acc.totDep=(acc.totDep||0)+dep.amount; db.totComp+=fee; dep.status='COMPLETED'; db.ledger.push(`${new Date().toLocaleTimeString()} ADMIN APPROVED DEPOSIT ${fmt(dep.amount)} for ${dep.memberName} - Net ${fmt(net)} added`); livelyUpdate(); saveFast(); }
-window.rejectDeposit=(id)=>{if(current!==0)return; db.deposits=db.deposits.filter(d=>d.id!==id); livelyUpdate(); saveFast();}
-window.approveWithdrawal=(id)=>{ if(current!==0)return alert('ADMIN ONLY'); let w=db.withdrawals.find(d=>d.id===id); if(!w||w.status=='COMPLETED')return; let acc=db.accounts[w.memberIdx]; if(w.amount>acc.bal){alert('No bal');return;} let oldPrice=db.mid; acc.bal-=w.amount; acc.totWith=(acc.totWith||0)+w.amount; w.status='COMPLETED'; db.mid=Math.max(1,db.mid - w.amount/80000); db.candles.push({t:Date.now(),o:oldPrice,h:Math.max(oldPrice,db.mid)+0.2,l:Math.min(oldPrice,db.mid)-1,c:db.mid}); if(db.candles.length>50)db.candles.shift(); db.ledger.push(`${new Date().toLocaleTimeString()} ADMIN APPROVED WITHDRAWAL ${fmt(w.amount)} for ${w.memberName} - Price ${oldPrice.toFixed(2)} -> ${db.mid.toFixed(2)}`); livelyUpdate(); saveFast(); }
-window.rejectWithdrawal=(id)=>{if(current!==0)return; db.withdrawals=db.withdrawals.filter(d=>d.id!==id); livelyUpdate(); saveFast();}
-window.doTrade=(type)=>{
-  let s=parseFloat(document.getElementById('tradeQty').value); if(!s||s<=0){alert('Enter shares');return;}
-  let mid=getMid(); let bid=getBid(), ask=getAsk(); let price=type==='buy'?ask:bid; let gross=s*price; let comm=gross*0.005; let acc=db.accounts[current]; if(!acc)return;
-  if(!acc.holdings) acc.holdings={OIL:acc.shares||0,KESCOIN:0}; if(acc.avgKESCOIN===undefined) acc.avgKESCOIN=0; if(acc.avgOIL===undefined) acc.avgOIL=acc.avg||0;
-  let oldPrice=mid; let oldMidOIL=db.mid;
-  if(type==='buy'){
-    let tot=gross+comm; if(acc.bal<=0){alert('Insufficient balance. Deposit via M-Pesa 0741097779 - Wait Admin Approve.');return;} if(tot>acc.bal){alert('Need '+fmt(tot)+' have '+fmt(acc.bal));return;}
-    acc.bal-=tot;
-    if(currentAsset==='OIL'){ let newCost=acc.holdings.OIL*acc.avgOIL+gross; acc.holdings.OIL+=s; acc.avgOIL=acc.holdings.OIL>0?newCost/acc.holdings.OIL:0; acc.shares=acc.holdings.OIL; acc.avg=acc.avgOIL; db.mid=Math.max(1,db.mid + s*0.01); db.fear=Math.max(0,db.fear - s*0.1); db.candles.push({t:Date.now(),o:oldMidOIL,h:Math.max(oldMidOIL,db.mid)+0.5,l:Math.min(oldMidOIL,db.mid)-0.3,c:db.mid}); }
-    else { let newCost=acc.holdings.KESCOIN*acc.avgKESCOIN+gross; acc.holdings.KESCOIN+=s; acc.avgKESCOIN=acc.holdings.KESCOIN>0?newCost/acc.holdings.KESCOIN:0; assets.KESCOIN.price=Math.max(10, assets.KESCOIN.price + s*0.01); db.fear=Math.max(0,db.fear - s*0.1); if(!db.kesCoinCandles) db.kesCoinCandles=[]; db.kesCoinCandles.push({t:Date.now(),o:oldPrice,h:Math.max(oldPrice,assets.KESCOIN.price)+0.5,l:Math.min(oldPrice,assets.KESCOIN.price)-0.3,c:assets.KESCOIN.price}); if(db.kesCoinCandles.length>50) db.kesCoinCandles.shift(); }
-  } else {
-    if(currentAsset==='OIL'){ if(acc.holdings.OIL<=0){alert('You have 0 shares');return;} if(s>acc.holdings.OIL){alert('Only '+acc.holdings.OIL+' shares');return;} let realized=(price - acc.avgOIL)*s - comm; acc.realizedPL=(acc.realizedPL||0)+realized; acc.bal+=gross-comm; acc.holdings.OIL-=s; if(acc.holdings.OIL==0) acc.avgOIL=0; acc.shares=acc.holdings.OIL; acc.avg=acc.avgOIL; let crash=s*0.02*(1+db.fear/100); db.mid=Math.max(1,db.mid - crash); db.fear+=s*0.2; db.candles.push({t:Date.now(),o:oldMidOIL,h:Math.max(oldMidOIL,db.mid)+0.2,l:Math.min(oldMidOIL,db.mid)-0.8,c:db.mid}); }
-    else { if(acc.holdings.KESCOIN<=0){alert('You have 0 KES COIN');return;} if(s>acc.holdings.KESCOIN){alert('Only '+acc.holdings.KESCOIN+' KES COIN');return;} let realized=(price - acc.avgKESCOIN)*s - comm; acc.realizedKESCOIN=(acc.realizedKESCOIN||0)+realized; acc.realizedPL=(acc.realizedPL||0)+realized; acc.bal+=gross-comm; acc.holdings.KESCOIN-=s; if(acc.holdings.KESCOIN==0) acc.avgKESCOIN=0; let crash=s*0.02*(1+db.fear/100); assets.KESCOIN.price=Math.max(10, assets.KESCOIN.price - crash); db.fear+=s*0.2; if(!db.kesCoinCandles) db.kesCoinCandles=[]; db.kesCoinCandles.push({t:Date.now(),o:oldPrice,h:Math.max(oldPrice,assets.KESCOIN.price)+0.2,l:Math.min(oldPrice,assets.KESCOIN.price)-0.8,c:assets.KESCOIN.price}); if(db.kesCoinCandles.length>50) db.kesCoinCandles.shift(); }
+  grid.innerHTML=html;
+  // CEO box inputs
+  let s=getDividendSchedule();
+  let d1=$('divDay1'); if(d1) d1.value=s.day1;
+  let d2=$('divDay2'); if(d2) d2.value=s.day2;
+  // One-off list
+  let oo=$('oneOffList'); if(oo) oo.innerHTML=(db.dividendOneOffs||[]).length?(db.dividendOneOffs||[]).map(x=>`<div class="dep">${x.date} — ${x.note} ${current===0?`<button class="btn ghost" style="padding:4px 8px;min-height:28px;float:right" onclick="deleteOneOff('${x.date}')">Delete</button>`:''}</div>`).join(''):'<div class="sub">No one-off dates yet</div>';
+  let ce=$('calEventList'); if(ce) ce.innerHTML=(db.calEvents||[]).length?(db.calEvents||[]).map((x,i)=>`<div class="dep">${x.date} — ${x.text} ${current===0?`<button class="btn ghost" style="padding:4px 8px;min-height:28px;float:right" onclick="deleteCalEvent(${i})">Delete</button>`:''}</div>`).join(''):'<div class="sub">No events yet</div>';
+  // Upcoming dividends - next 4
+  let up=$('upcomingDivs'); if(up){
+    let list=[]; let base=new Date(); base.setHours(0,0,0,0);
+    for(let i=0;i<62 && list.length<4;i++){ let d=new Date(base); d.setDate(base.getDate()+i); if(isDividendDay(d)) list.push(d); }
+    up.innerHTML=list.map(d=>`<div class="dep">💰 <b>${fmtDate(d)}</b> — ${d.getTime()===new Date(new Date().setHours(0,0,0,0)).getTime()?'🎉 TODAY — CEO can trigger now':'In '+Math.ceil((d-new Date(new Date().setHours(0,0,0,0)))/86400000)+' day(s)'}</div>`).join('');
   }
-  if(db.candles.length>50)db.candles.shift();
-  db.ledger.push(`${new Date().toLocaleTimeString()} ${type.toUpperCase()} ${s} ${currentAsset} @ ${price.toFixed(2)} by ${db.members[current].name} - ${currentAsset} ${oldPrice.toFixed(2)} -> ${getMid().toFixed(2)}`);
-  livelyUpdate(); saveFast();
+  updateDividendUI();
 }
-window.setCompanyProfit=()=>{if(current!==0)return; let p=parseFloat(document.getElementById('compProfitInput').value); if(!p)return alert('Enter P/L'); let half=p/2; db.totComp+=p; db.totReinvest+=half; db.hidden+=half; let ch=half/200000; let oldPrice=db.mid; db.mid=Math.max(1,db.mid+ch); if(p<0){db.fear+=Math.abs(p)/50000; db.candles.push({t:Date.now(),o:oldPrice,h:Math.max(oldPrice,db.mid)+0.3,l:Math.min(oldPrice,db.mid)-1.5,c:db.mid});}else{db.fear=Math.max(0,db.fear - Math.abs(p)/80000); db.candles.push({t:Date.now(),o:oldPrice,h:Math.max(oldPrice,db.mid)+0.8,l:Math.min(oldPrice,db.mid)-0.3,c:db.mid});} if(db.candles.length>50)db.candles.shift(); db.ledger.push(`${new Date().toLocaleTimeString()} COMPANY ${p>0?'PROFIT':'LOSS'} ${fmt(p)} - Price ${oldPrice.toFixed(2)} -> ${db.mid.toFixed(2)}`); livelyUpdate(); saveFast();}
-window.resetAllZero=()=>{if(current!==0)return; if(!confirm('Reset all to 0? Equitify will reset to 1000.'))return; db.accounts={}; db.members.forEach((m,i)=>{if(i<8) db.accounts[i]={bal:0,shares:0,avg:0,totDep:0,totWith:0,realizedPL:0,holdings:{OIL:0,KESCOIN:0},avgOIL:0,avgKESCOIN:0,realizedKESCOIN:0}}); db.accounts[8]={bal:1000,shares:0,avg:0,totDep:0,totWith:0,realizedPL:0,holdings:{OIL:0,KESCOIN:0},avgOIL:0,avgKESCOIN:0,realizedKESCOIN:0}; db.mid=224; assets.KESCOIN.price=150; db.totComp=0; db.totReinvest=0; db.hidden=0; db.fear=0; db.news=[]; db.deposits=[]; db.withdrawals=[]; db.chat=[]; db.equitify={phase:'ACCUMULATION',dayOpen:224,moveUsed:0,proposals:[],startCash:1000,log:["EQUITIFY reset to 1000"]}; db.ledger=["KES OIL x KES COIN - Built by DEDAN ONYANGO CEO - Kisumu - Equitify Start 1000"]; let price=224; let base=new Date(2026,10,11); db.candles=[]; for(let i=29;i>=0;i--){let d=new Date(base); d.setDate(base.getDate()-i); let open=price; let ch=(Math.random()-0.48)*1.8; let close=Math.max(1,open+ch); let high=Math.max(open,close)+Math.random()*1.2; let low=Math.min(open,close)-Math.random()*1.2; low=Math.max(1,low); db.candles.push({t:d.getTime(),o:open,h:high,l:low,c:close}); price=close;} db.mid=price; let lp=150; db.kesCoinCandles=[]; for(let i=29;i>=0;i--){let d=new Date(base); d.setDate(base.getDate()-i); let open=lp; let ch=(Math.random()-0.48)*0.6; let close=Math.max(10,open+ch); db.kesCoinCandles.push({t:d.getTime(),o:open,h:Math.max(open,close)+0.4,l:Math.max(10,Math.min(open,close)-0.4),c:close}); lp=close;} assets.KESCOIN.price=lp; tvReset(); livelyUpdate(); saveFast();}
-window.triggerDividends=()=>{
-  if(current!==0)return; if(db.hidden<=0)return alert('No hidden pool');
-  let totalShares=Object.values(db.accounts).reduce((s,a)=>s+((a.holdings?a.holdings.OIL:a.shares)||0)+((a.holdings?a.holdings.KESCOIN:0)||0),0);
-  if(totalShares==0)return alert('No shares held');
-  let pool=db.hidden;
-  Object.keys(db.accounts).forEach(i=>{ let acc=db.accounts[i]; let sh=((acc.holdings?acc.holdings.OIL:acc.shares)||0)+((acc.holdings?acc.holdings.KESCOIN:0)||0); if(!sh)return; let share=sh/totalShares; let gross=pool*share; let fee=gross*0.02; let payout=gross-fee; acc.bal+=payout; acc.realizedPL=(acc.realizedPL||0)+payout; });
-  document.getElementById('lastDiv').textContent=`Pool ${fmt(pool)} distributed to ${totalShares} shares (OIL+KES COIN) - Credited to Available Balance`; db.hidden=0; db.ledger.push(`${new Date().toLocaleTimeString()} DIVIDENDS ${fmt(pool)} distributed - Added to Available Balance`); livelyUpdate(); saveFast();
+function setSyncUI(ok, msg){
+  fbOK = ok;
+  let a=$('fbStatus'); if(a) a.textContent = ok ? '● Live' : '● Local';
+  let b=$('syncStatus'); if(b) b.textContent = msg || (ok ? 'Synced with Firebase — all devices see same data' : 'Local mode — all features work. To sync, set Firebase Rules to allow read/write, then refresh.');
+  let c=$('syncHint'); if(c) c.textContent = ok ? 'Synced — Tap Approve to add cash instantly. Fee 1.5% applied.' : 'Local mode — Approve works on this device. To sync to all phones, fix Firebase Rules (read/write = true) then tap Force Refresh.';
+  let d=$('loginStatus'); if(d) d.textContent = ok ? '✓ Ready — Firebase Live' : '✓ Ready — works even offline';
 }
-window.publishNews=()=>{if(current!==0)return; let t=document.getElementById('newsTitle').value.trim(); let b=document.getElementById('newsBody').value.trim(); if(!t)return alert('Headline'); db.news.push({id:Date.now(),t:t,body:b,p:db.mid,time:new Date().toLocaleString(),author:db.members[current].name}); db.ledger.push(`${new Date().toLocaleTimeString()} NEWS: ${t} - Impacts Equitify Analysis`); livelyUpdate(); saveFast();}
-window.sendChat=function(){ let inp=document.getElementById('chatInput'); let text=inp.value.trim(); if(!text) return; if(!db.chat) db.chat=[]; db.chat.push({id:Date.now()+Math.random(), memberIdx:current, name:db.members[current].name, text:text.slice(0,500), time:new Date().toLocaleString(), ts:Date.now()}); if(db.chat.length>200) db.chat=db.chat.slice(-200); inp.value=''; livelyUpdate(); saveFast(); }
-window.deleteChat=function(id){ if(current!==0) return alert('Admin only can delete'); db.chat=(db.chat||[]).filter(m=>m.id!==id); livelyUpdate(); saveFast(); }
-function renderChat(){ let box=document.getElementById('chatBox'); if(!box) return; let chats=db.chat||[]; if(chats.length===0){ box.innerHTML='<div class="sub" style="text-align:center;padding:20px">No messages yet — Say Hi to the family 👋</div>'; return; } box.innerHTML=chats.slice(-100).map(m=>{ let isMe=m.memberIdx===current; let isAdmin=m.memberIdx===0; return `<div class="chat-msg" style="align-self:${isMe?'flex-end':'flex-start'};background:${isMe?'#00d395':'#171e3a'};color:${isMe?'#000':'#eef1f8'};border-bottom-${isMe?'right':'left'}-radius:4px"><div style="font-size:10px;font-weight:800;opacity:.8">${isAdmin?'👑 ':''}${m.name} • ${m.time}</div><div style="font-size:13px;margin-top:2px;line-height:1.5">${String(m.text).replace(/</g,'&lt;')}</div>${current===0?`<button onclick="deleteChat(${m.id})" style="background:none;border:none;color:#ff4757;font-size:10px;cursor:pointer;margin-top:4px">Delete</button>`:''}</div>`; }).join(''); box.scrollTop=box.scrollHeight; }
-function renderAllInstant(){
+function persistLocal(){ try{ localStorage.setItem('kes_final_cal_db', JSON.stringify({price, candles, db})); }catch(e){} }
+function loadLocal(){ try{ let s=JSON.parse(localStorage.getItem('kes_final_cal_db')||'null'); if(s){ price=s.price||START_PRICE; candles=s.candles||[]; if(s.db){ db={...db, ...s.db}; if(!db.dividendSchedule) db.dividendSchedule={day1:15,day2:30}; if(!db.dividendOneOffs) db.dividendOneOffs=[]; if(!db.calEvents) db.calEvents=[]; if(!db.dividendHistory) db.dividendHistory=[]; } } }catch(e){} }
+function makeCandles(){
+  if(candles.length) return;
+  let lp=START_PRICE, base=new Date(2026,10,11);
+  for(let i=29;i>=0;i--){ let d=new Date(base); d.setDate(base.getDate()-i); let o=lp, ch=(Math.random()-0.48)*1.0, c=Math.max(10,o+ch); candles.push({t:d.getTime(),o,h:Math.max(o,c)+0.6,l:Math.max(10,Math.min(o,c)-0.6),c}); lp=c; }
+  price=lp;
+}
+function initFirebase(){
+  try{
+    if(!window.firebase) { setSyncUI(false); return; }
+    if(!firebase.apps || !firebase.apps.length){
+      firebase.initializeApp({apiKey:"AIzaSyD9t61BjdeejPfxXu4HwPzdFf_uFJB4GzA",authDomain:"kescorp.firebaseapp.com",databaseURL:"https://kescorp-default-rtdb.firebaseio.com",projectId:"kescorp",storageBucket:"kescorp.firebasestorage.app",messagingSenderId:"704374885230",appId:"1:704374885230:web:affcee8447654b1c468f7f"});
+    }
+    fbRef=firebase.database().ref('kesinc_live_v6_legit_final');
+    fbRef.on('value', snap=>{
+      if(!snap.exists() || saving) return;
+      let v=snap.val(); if(!v) return;
+      let localDeps=db.deposits||[], localWith=db.withdrawals||[];
+      if(v.kesCoinCandles && v.kesCoinCandles.length) candles=v.kesCoinCandles;
+      if(v.mid) price=v.mid;
+      if(v.accounts) db.accounts=v.accounts;
+      if(v.deposits) db.deposits=v.deposits;
+      if(v.withdrawals) db.withdrawals=v.withdrawals;
+      if(v.news) db.news=v.news;
+      if(v.ledger) db.ledger=v.ledger;
+      if(v.chat) db.chat=v.chat;
+      if(v.totComp!==undefined) db.totComp=v.totComp;
+      if(v.totReinvest!==undefined) db.totReinvest=v.totReinvest;
+      if(v.hidden!==undefined) db.hidden=v.hidden;
+      if(v.fear!==undefined) db.fear=v.fear;
+      if(v.equitify) db.equitify={...db.equitify, ...v.equitify};
+      if(v.dividendSchedule) db.dividendSchedule=v.dividendSchedule;
+      if(v.dividendOneOffs) db.dividendOneOffs=v.dividendOneOffs;
+      if(v.calEvents) db.calEvents=v.calEvents;
+      if(v.dividendHistory) db.dividendHistory=v.dividendHistory;
+      if(v.equitifyAccount){ db.eqAcc={bal:v.equitifyAccount.bal||1000, shares:v.equitifyAccount.holdings?.KESCOIN||0, avg:v.equitifyAccount.avgKESCOIN||0, realized:v.equitifyAccount.realizedPL||0}; }
+      if(v.kesCoinCandles && v.kesCoinCandles.length) price=v.kesCoinCandles[v.kesCoinCandles.length-1].c;
+      localDeps.forEach(x=>{ if(!db.deposits.find(y=>Number(y.id)===Number(x.id))) db.deposits.push(x); });
+      localWith.forEach(x=>{ if(!db.withdrawals.find(y=>Number(y.id)===Number(x.id))) db.withdrawals.push(x); });
+      Object.keys(db.accounts).forEach(k=>{ let a=db.accounts[k]; if(a.holdings && a.holdings.KESCOIN!==undefined){ a.shares=a.holdings.KESCOIN; a.avg=a.avgKESCOIN||0; a.realized=a.realizedPL||0; } if(a.shares===undefined) a.shares=0; if(a.avg===undefined) a.avg=0; if(a.bal===undefined) a.bal=0; });
+      persistLocal(); setSyncUI(true); if(current!==null){ render(); renderCalendar(); } else { renderAdmin(); renderCalendar(); }
+    }, err=>{
+      console.log('Firebase blocked, staying Local:', err && err.message);
+      setSyncUI(false);
+    });
+  }catch(e){ setSyncUI(false); }
+}
+function saveToFirebase(){
+  persistLocal();
+  if(!fbRef) return;
+  saving=true;
+  let accounts={};
+  Object.keys(db.accounts).forEach(k=>{ let a=db.accounts[k]; accounts[k]={bal:a.bal, totDep:a.totDep||0, totWith:a.totWith||0, holdings:{KESCOIN:a.shares||0}, avgKESCOIN:a.avg||0, realizedPL:a.realized||0}; });
+  let payload={...db, accounts, mid:price, kesCoinCandles:candles, equitifyAccount:{bal:db.eqAcc.bal, holdings:{KESCOIN:db.eqAcc.shares}, avgKESCOIN:db.eqAcc.avg, realizedPL:db.eqAcc.realized}};
+  fbRef.set(payload).then(()=>{ saving=false; setSyncUI(true); }).catch(err=>{ saving=false; console.log('Save blocked, kept Local:', err && err.message); setSyncUI(false); });
+}
+function forceRefresh(){
+  if(!fbRef){ renderAdmin(); return; }
+  fbRef.once('value').then(snap=>{
+    if(snap.exists()){
+      let v=snap.val();
+      if(v.kesCoinCandles) candles=v.kesCoinCandles;
+      if(v.deposits) db.deposits=v.deposits;
+      if(v.withdrawals) db.withdrawals=v.withdrawals;
+      if(v.accounts) db.accounts=v.accounts;
+      if(v.dividendSchedule) db.dividendSchedule=v.dividendSchedule;
+      if(v.dividendOneOffs) db.dividendOneOffs=v.dividendOneOffs;
+      if(v.calEvents) db.calEvents=v.calEvents;
+      persistLocal(); setSyncUI(true); render(); renderCalendar(); renderAdmin();
+    }
+  }).catch(err=>{ console.log('Refresh blocked, staying Local'); setSyncUI(false); renderAdmin(); });
+}
+function setTheme(t){ if(t!=='midnight'&&t!=='light') t='midnight'; document.documentElement.setAttribute('data-theme',t); try{localStorage.setItem('kes_theme',t);}catch(e){} let s=$('themeSelect'); if(s) s.value=t; queueChart(); }
+(function(){ try{ let t=localStorage.getItem('kes_theme')||'midnight'; if(t!=='midnight'&&t!=='light') t='midnight'; document.documentElement.setAttribute('data-theme',t); setTimeout(()=>{ let s=$('themeSelect'); if(s) s.value=t; },50); }catch(e){} })();
+function getAcc(i){ if(!db.accounts[i]) db.accounts[i]={bal:0,shares:0,avg:0,totDep:0,totWith:0,realized:0}; let a=db.accounts[i]; if(a.shares===undefined) a.shares=0; return a; }
+function livePL(a){ let cost=(a.shares||0)*(a.avg||0); let val=(a.shares||0)*price; return {live:val-cost, pct:cost>0?((val-cost)/cost*100):0, equity:(a.bal||0)+val, val}; }
+function render(){
   if(current===null) return;
-  let acc=db.accounts[current]; if(!acc) return;
-  if(!acc.holdings) acc.holdings={OIL:acc.shares||0,KESCOIN:0};
-  let calc=calcLivePL(acc);
-  updateLaceUI();
-  let set=(id,txt)=>{let e=document.getElementById(id); if(e) e.textContent=txt;};
-  set('myCash', fmt(acc.bal)); set('pCash', fmt(acc.bal)); set('fCash', fmt(acc.bal));
-  set('myShares', `OIL ${acc.holdings.OIL} • KES ${acc.holdings.KESCOIN}`);
-  set('pShares', `OIL ${acc.holdings.OIL} • KES ${acc.holdings.KESCOIN} • ${fmt(calc.totalPL)}`);
-  set('fShares', String(acc.holdings.OIL)); set('fSharesLace', String(acc.holdings.KESCOIN));
-  set('fTotDep', fmt(acc.totDep||0)); set('fTotWith', fmt(acc.totWith||0));
-  set('fLivePL', fmt(calc.livePL)); set('fPLPercent', calc.percent.toFixed(2)+'% deviation');
-  set('fEquity', fmt(acc.bal + calc.livePL));
-  let avgCur = currentAsset==='OIL' ? (acc.avgOIL||acc.avg||0) : (acc.avgKESCOIN||0);
-  set('fAvg', avgCur>0?fmt(avgCur):'-');
-  set('priceTime', `Live Market • ${currentAsset} • M-Pesa 0741097779 • Price moves ONLY on trades`);
-  let membersHtml = db.members.slice(0,8).map((m,i)=>{ let a=db.accounts[i]||{bal:0,holdings:{OIL:0,KESCOIN:0}}; let c=calcLivePL(a); let h=a.holdings||{OIL:a.shares||0,KESCOIN:0}; return `<div class="row"><span>${i===0?'👑 ':''}${m.name}<div class="sub">OIL ${h.OIL} • KES ${h.KESCOIN}</div></span><b style="color:${c.totalPL>=0?'#00d395':'#ff4757'}">${fmt(c.totalPL)}</b></div>`; }).join('');
-  let ml=document.getElementById('membersList'); if(ml) ml.innerHTML=membersHtml;
-  let mlf=document.getElementById('membersListFull'); if(mlf) mlf.innerHTML=membersHtml;
-  let md=document.getElementById('myDeposits'); if(md) md.innerHTML=(db.deposits||[]).filter(d=>d.memberIdx===current).map(d=>`<div class="depCard">${fmt(d.amount)} • ${d.method||''} • ${d.ref||''} • <b>${d.status}</b></div>`).join('')||'<div class="sub">No deposits yet</div>';
-  let mw=document.getElementById('myWithdrawals'); if(mw) mw.innerHTML=(db.withdrawals||[]).filter(d=>d.memberIdx===current).map(d=>`<div class="depCard">${fmt(d.amount)} • ${d.phone||''} • <b>${d.status}</b></div>`).join('')||'<div class="sub">No withdrawals yet</div>';
-  if(current===0){
-    let ad=document.getElementById('adminDeposits'); if(ad) ad.innerHTML=(db.deposits||[]).filter(d=>d.status!=='COMPLETED').map(d=>`<div class="depCard">${d.memberName} • ${fmt(d.amount)} • ${d.method} • ${d.ref||''}<br><button class="btn btn-buy" style="padding:8px;margin-top:6px" onclick="approveDeposit(${d.id})">Approve</button> <button class="btn btn-sell" style="padding:8px" onclick="rejectDeposit(${d.id})">Reject</button></div>`).join('')||'<div class="sub">No pending deposits</div>';
-    let aw=document.getElementById('adminWithdrawals'); if(aw) aw.innerHTML=(db.withdrawals||[]).filter(d=>d.status!=='COMPLETED').map(d=>`<div class="depCard">${d.memberName} • ${fmt(d.amount)} • ${d.phone}<br><button class="btn btn-buy" style="padding:8px;margin-top:6px" onclick="approveWithdrawal(${d.id})">Approve</button> <button class="btn btn-sell" style="padding:8px" onclick="rejectWithdrawal(${d.id})">Reject</button></div>`).join('')||'<div class="sub">No pending withdrawals</div>';
-    set('totComp', fmt(db.totComp||0)); set('totReinvest', fmt(db.totReinvest||0)); set('hidPool', fmt(db.hidden||0)); set('hidPool2', fmt(db.hidden||0));
+  let a=getAcc(current); let p=livePL(a);
+  $('myCash').textContent=fmt(a.bal);
+  let ms=$('myShares'); ms.textContent=(a.shares||0)+' • '+fmt(p.live); ms.style.color=plColor(p.live);
+  let ps=$('pShares'); ps.textContent=(a.shares||0)+' • '+fmt(p.live); ps.style.color=plColor(p.live);
+  $('pCash').textContent=fmt(a.bal);
+  $('bid1').textContent=bid().toFixed(2); $('ask1').textContent=ask().toFixed(2); $('midPrice').textContent=price.toFixed(2)+' KES';
+  $('fCash').textContent=fmt(a.bal); $('fTotDep').textContent=fmt(a.totDep||0); $('fTotWith').textContent=fmt(a.totWith||0);
+  $('fShares').textContent=a.shares||0; setPL($('fLivePL'), p.live);
+  let fp=$('fPLPct'); fp.textContent=p.pct.toFixed(2)+'%'; fp.style.color=plColor(p.live);
+  $('fEquity').textContent=fmt(p.equity); $('fAvg').textContent=a.shares>0?fmt(a.avg):'-'; $('fCurrent').textContent=price.toFixed(2)+' KES';
+  $('totComp').textContent=fmt(db.totComp); $('totReinvest').textContent=fmt(db.totReinvest); $('hidPool').textContent=fmt(db.hidden); $('hidPool2').textContent=fmt(db.hidden);
+  calcCost();
+  let sorted=MEMBERS.slice(0,8).map((m,i)=>{ let aa=getAcc(i); let pp=livePL(aa); return {name:m.name, shares:aa.shares||0, total:pp.live+(aa.realized||0), pct:pp.pct, live:pp.live}; }).sort((x,y)=>y.total-x.total);
+  let html=sorted.map((m,ri)=>`<div class="row"><span>${ri+1}. ${m.name} <span class="sub">• ${m.shares} COIN</span></span><b style="color:${plColor(m.total)}">${fmt(m.total)} (${m.pct.toFixed(2)}%)</b></div>`).join('');
+  $('membersList').innerHTML=html; $('membersListFull').innerHTML=html;
+  $('tradeFeed').innerHTML=(db.ledger||[]).slice(-10).reverse().map(l=>`<div class="dep">${l}</div>`).join('');
+  $('newsList').innerHTML=(db.news||[]).slice().reverse().map(n=>`<div class="dep"><b>${n.t}</b><div class="sub">${n.body||''}</div><div class="sub">${n.time} • ${n.author}</div></div>`).join('')||'<div class="sub">No news yet</div>';
+  $('myDeposits').innerHTML=(db.deposits||[]).filter(d=>d.memberIdx===current).slice().reverse().map(d=>`<div class="dep">${d.timeStr} • ${fmt(d.amount)} • ${d.method} • <b>${d.status}</b></div>`).join('');
+  $('myWithdrawals').innerHTML=(db.withdrawals||[]).filter(w=>w.memberIdx===current).slice().reverse().map(w=>`<div class="dep">${w.timeStr} • ${fmt(w.amount)} • <b>${w.status}</b></div>`).join('');
+  let eq=db.eqAcc; let eqVal=eq.shares*price; let eqLive=eqVal-eq.shares*eq.avg;
+  $('eqCash').textContent=fmt(eq.bal); $('eqShares').textContent=eq.shares; setPL($('eqLivePL'), eqLive);
+  let ep=$('eqLivePct'); ep.textContent=(eq.shares*eq.avg>0?(eqLive/(eq.shares*eq.avg)*100):0).toFixed(2)+'%'; ep.style.color=plColor(eqLive);
+  let ei=$('eqIncome'); ei.textContent=fmt(eq.realized); ei.style.color=plColor(eq.realized);
+  $('eqEquity').textContent=fmt(eq.bal+eqVal); $('eqPhase').textContent=db.equitify.phase||'ACCUMULATION';
+  $('eqPending').innerHTML=(db.equitify.proposals||[]).map((pp,idx)=>`<div class="dep"><b>${pp.mode} • ${pp.qty} shares • ${pp.reason||''}</b><div class="sub">Status: ${pp.status}</div>${pp.status!=='FILLED'?`<div style="display:flex;gap:6px;margin-top:8px"><button class="btn buy" onclick="fillEq(${idx})">Admin Fill</button><button class="btn ghost" onclick="rejectEq(${idx})">Reject</button></div>`:''}</div>`).join('')||'<div class="sub">No proposals yet</div>';
+  $('eqLog').innerHTML=(db.equitify.log||[]).slice(-20).reverse().map(l=>`<div>${l}</div>`).join('');
+  renderChat(); renderAdmin(); renderCalendar(); updateDividendUI();
+}
+function renderAdmin(){
+  let deps=(db.deposits||[]).filter(d=>d.status!=='COMPLETED'), withs=(db.withdrawals||[]).filter(w=>w.status!=='COMPLETED');
+  $('depCount').textContent=deps.length+' pending'; $('withCount').textContent=withs.length+' pending';
+  let pb=$('pendingBadge'); if(pb){ let t=deps.length+withs.length; pb.style.display=t>0?'inline':'none'; pb.textContent=t; }
+  let ad=$('adminDeposits'); if(ad) ad.innerHTML=deps.length?deps.map(d=>`<div class="dep" style="border:2px solid #00d395"><b>${d.memberName}</b> • <b style="color:#00d395">${fmt(d.amount)}</b><br>Method: ${d.method} • Ref: <b>${d.ref||'-'}</b><br>${d.timeStr} • <b style="color:#f59e0b">${d.status}</b><br><span class="sub">Fee 1.5% = ${fmt(d.amount*DEPOSIT_FEE)} • Net to member = ${fmt(d.amount*(1-DEPOSIT_FEE))}</span><br><button class="btn buy" style="width:100%;padding:14px;margin-top:8px" onclick="approveDeposit(${d.id})">✅ APPROVE — Add ${fmt(d.amount*(1-DEPOSIT_FEE))}</button><button class="btn ghost" style="width:100%;margin-top:6px" onclick="rejectDeposit(${d.id})">Reject</button></div>`).join(''):'<div class="sub">No pending deposits ✅</div>';
+  let aw=$('adminWithdrawals'); if(aw) aw.innerHTML=withs.length?withs.map(w=>`<div class="dep" style="border:2px solid #ff4757"><b>${w.memberName}</b> • <b style="color:#ff4757">${fmt(w.amount)}</b><br>Phone: ${w.phone} • ${w.timeStr}<br><button class="btn buy" style="width:100%;padding:14px;margin-top:8px" onclick="approveWithdrawal(${w.id})">✅ APPROVE</button><button class="btn ghost" style="width:100%;margin-top:6px" onclick="rejectWithdrawal(${w.id})">Reject</button></div>`).join(''):'<div class="sub">No pending withdrawals ✅</div>';
+}
+function renderChat(){
+  let box=$('chatBox'); if(!box) return; let chats=db.chat||[];
+  if(!chats.length){ box.innerHTML='<div class="sub" style="text-align:center;padding:20px">No messages yet — Say Hi 👋</div>'; return; }
+  box.innerHTML=chats.slice(-100).map(m=>{ let me=m.memberIdx===current; return `<div class="chat" style="align-self:${me?'flex-end':'flex-start'};background:${me?'#00d395':'var(--card)'};color:${me?'#000':'var(--text)'}"><div style="font-size:10px;font-weight:800;opacity:.8">${m.memberIdx===0?'👑 ':''}${m.name} • ${m.time}</div><div style="margin-top:2px">${String(m.text).replace(/</g,'&lt;')}</div>${current===0?`<button onclick="deleteChat(${m.id})" style="background:none;border:none;color:#ff4757;font-size:10px;cursor:pointer;margin-top:4px">Delete</button>`:''}</div>`; }).join('');
+  setTimeout(()=>{ box.scrollTop=box.scrollHeight; },20);
+  let b=$('chatBadge'); if(b){ let u=chats.filter(c=>c.memberIdx!==current).length; b.style.display=u>0?'inline':'none'; b.textContent=u; }
+}
+function doLogin(){
+  let idx=parseInt($('memberSelect').value,10); let pin=($('pinInput').value||'').trim();
+  if(isNaN(idx)||!MEMBERS[idx]||MEMBERS[idx].pin!==pin) return alert('Wrong PIN — check member + PIN');
+  current=idx;
+  $('login').classList.add('hidden'); $('app').classList.remove('hidden');
+  $('whoBadge').textContent=MEMBERS[idx].name+(idx===0?' (CEO)':'');
+  ['b-company','b-div','b-equitify'].forEach(id=>$(id).classList.toggle('hidden', idx!==0));
+  $('adminNewsBox').classList.toggle('hidden', idx!==0);
+  let cab=$('calAdminBox'); if(cab) cab.classList.toggle('hidden', idx!==0);
+  render(); queueChart(); queueChartFull(); renderCalendar();
+  if(idx===0) setTimeout(()=>{ renderAdmin(); forceRefresh(); },200);
+}
+function logout(){ current=null; $('login').classList.remove('hidden'); $('app').classList.add('hidden'); $('whoBadge').textContent='Not logged'; $('pinInput').value=''; }
+function switchTab(t){
+  if((t==='company'||t==='div'||t==='equitify') && current!==0) return alert('CEO ONLY — DEDAN ONYANGO');
+  document.querySelectorAll('.tab').forEach(el=>el.classList.add('hidden'));
+  let target=$('tab-'+t); if(!target) return alert('Tab not found: '+t);
+  target.classList.remove('hidden');
+  document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));
+  let btn=$('b-'+t); if(btn) btn.classList.add('active');
+  if(t==='charts') setTimeout(()=>queueChartFull(),20);
+  if(t==='trade') setTimeout(()=>queueChart(),20);
+  if(t==='company'){ renderAdmin(); setTimeout(()=>forceRefresh(),100); }
+  if(t==='equitify') setTimeout(()=>genEqAnalysis(),20);
+  if(t==='chat') setTimeout(()=>renderChat(),20);
+  if(t==='faqs') renderFAQ();
+  if(t==='calendar') setTimeout(()=>{ renderCalendar(); updateDividendUI(); },20);
+  if(t==='div') setTimeout(()=>updateDividendUI(),20);
+}
+function calcCost(){ let q=Number($('tradeQty').value||0); let cost=q*price*(1+TRADE_FEE); $('tradeCost').textContent=fmt(cost); $('costLabel').textContent='Cost: '+fmt(cost)+' • KES COIN @ Ask '+ask().toFixed(2); }
+function pushCandle(oldP){ candles.push({t:Date.now(),o:oldP,h:Math.max(oldP,price)+0.6,l:Math.min(oldP,price)-0.6,c:price}); if(candles.length>60) candles.shift(); }
+function doTrade(type){
+  if(current===null) return alert('Login first');
+  let s=parseFloat($('tradeQty').value); if(!s||s<=0) return alert('Enter shares e.g 10');
+  let a=getAcc(current); let oldP=price; let p=type==='buy'?ask():bid(); let gross=s*p; let comm=gross*TRADE_FEE;
+  if(type==='buy'){
+    let tot=gross+comm; if((a.bal||0)<=0) return alert('Insufficient. Deposit via M-Pesa 0741097779 then wait for Admin Approve.'); if(tot>a.bal) return alert('Need '+fmt(tot)+' have '+fmt(a.bal));
+    a.bal-=tot; let newCost=(a.shares||0)*(a.avg||0)+gross; a.shares=(a.shares||0)+s; a.avg=a.shares>0?newCost/a.shares:0; price=Math.max(10,price+s*0.01); db.fear=Math.max(0,db.fear-s*0.1);
+  } else {
+    if((a.shares||0)<=0) return alert('You have 0 KES COIN — buy first'); if(s>a.shares) return alert('Only '+a.shares+' KES COIN');
+    let realized=(p-(a.avg||0))*s-comm; a.realized=(a.realized||0)+realized; a.bal+=gross-comm; a.shares-=s; if(a.shares===0) a.avg=0; price=Math.max(10,price-s*0.02*(1+db.fear/100)); db.fear+=s*0.2;
   }
-  let nl=document.getElementById('newsList'); if(nl) nl.innerHTML=(db.news||[]).slice().reverse().map(n=>`<div class="depCard"><b>${n.t}</b><br>${n.body||''}<br><span class="sub">${n.time} • ${n.author||''}</span></div>`).join('')||'<div class="sub">No news yet</div>';
-  let tf=document.getElementById('tradeFeed'); if(tf) tf.innerHTML=(db.ledger||[]).slice(-8).reverse().map(l=>`<div class="sub" style="padding:6px 0;border-bottom:1px solid #1e2642">${l}</div>`).join('');
-  let lg=document.getElementById('ledger'); if(lg) lg.innerHTML=(db.ledger||[]).slice(-20).reverse().join('<br>');
-  let cb=document.getElementById('chatBadge'); if(cb){ let unread=(db.chat||[]).length; cb.style.display='none'; }
-  renderChat(); renderEquitifyUI(); calcCost();
+  pushCandle(oldP); db.ledger.push(`${new Date().toLocaleTimeString()} ${type.toUpperCase()} ${s} KES COIN @ ${p.toFixed(2)} by ${MEMBERS[current].name}`);
+  render(); queueChart(); saveToFirebase();
 }
-function renderEquitifyUI(){
-  if(!db.accounts[8]) return; let acc=db.accounts[8]; let h=acc.holdings||{OIL:0,KESCOIN:0}; let start=db.equitify?.startCash||1000;
-  let set=(id,txt)=>{let e=document.getElementById(id); if(e) e.textContent=txt;};
-  set('eqStartBalDisplay', fmt(start)); set('eqCash', fmt(acc.bal)); set('eqSharesHeld', String(h.OIL)); set('eqSharesLace', String(h.KESCOIN));
-  let livePL = h.OIL*(db.mid-(acc.avgOIL||0)) + h.KESCOIN*(assets.KESCOIN.price-(acc.avgKESCOIN||0));
-  set('eqLivePL', fmt(livePL)); set('eqLivePLPct', ((livePL/(start||1))*100).toFixed(2)+'%');
-  set('eqIncome', fmt(acc.realizedPL||0)); set('eqEquity', fmt(acc.bal + h.OIL*db.mid + h.KESCOIN*assets.KESCOIN.price));
-  set('eqPhase', db.equitify?.phase||'ACCUMULATION'); set('eqMoveUsed', (db.equitify?.moveUsed||0).toFixed(2)+'%'); set('eqLossUsed', fmt(db.equitify?.lossUsed||0));
-  set('eqRateMid', fmt(getMid())); set('eqRateBid', fmt(getBid())); set('eqRateAsk', fmt(getAsk())); set('eqRateFear', String(Math.round(db.fear||0))); set('eqRateTime', new Date().toLocaleTimeString());
-  set('eqStartBalNote', 'Current: '+fmt(start));
-  let pend=document.getElementById('eqPending'); if(pend) pend.innerHTML=(db.equitify?.proposals||[]).map((p,i)=>`<div class="depCard"><b>${p.asset} • ${p.mode} • ${p.qty} shares</b><br>${p.reason||''}<br><span class="sub">Status: ${p.stage||'PENDING'} • ${p.time||''}</span><br><button class="btn btn-blue" style="padding:8px;margin-top:6px" onclick="advanceEquitify(${i})">Advance → ${nextStage(p.stage)}</button> <button class="btn btn-sell" style="padding:8px" onclick="rejectEquitify(${i})">Reject</button></div>`).join('')||'<div class="sub">No proposals yet</div>';
-  let log=document.getElementById('eqLog'); if(log) log.innerHTML=(db.equitify?.log||[]).slice(-20).reverse().join('<br>');
+function requestDeposit(){
+  if(current===null) return alert('Login first');
+  let amt=parseFloat($('depAmt').value); if(!amt||amt<=0) return alert('Enter amount e.g 10000');
+  let dep={id:Date.now(),memberIdx:current,memberName:MEMBERS[current].name,amount:amt,method:$('depMethod').value,ref:$('depRef').value.trim(),status:'PENDING',time:Date.now(),timeStr:new Date().toLocaleString()};
+  db.deposits.push(dep); db.ledger.push(`${new Date().toLocaleTimeString()} REQUEST DEPOSIT ${fmt(amt)} by ${dep.memberName} - WAITING ADMIN - Fee 1.5%`);
+  $('depAmt').value=''; $('depRef').value=''; render(); saveToFirebase(); alert(`✅ Deposit request sent! KES ${amt.toLocaleString()} → You will get ${fmt(amt*(1-DEPOSIT_FEE))} after 1.5% fee (${fmt(amt*DEPOSIT_FEE)}) when Admin approves.`);
 }
-function nextStage(s){ if(!s||s==='RESEARCH') return 'RISK'; if(s==='RISK') return 'TREASURY'; if(s==='TREASURY') return 'COMMITTEE'; if(s==='COMMITTEE') return 'ADMIN'; return 'FILL'; }
-window.createEquitifyProposal=()=>{ if(current!==0) return alert('CEO ONLY'); let asset=document.getElementById('eqAsset').value; let mode=document.getElementById('eqMode').value; let qty=parseFloat(document.getElementById('eqQty').value||2); let reason=document.getElementById('eqReason').value||''; if(!db.equitify.proposals) db.equitify.proposals=[]; db.equitify.proposals.push({asset,mode,qty,reason,stage:'RESEARCH',time:new Date().toLocaleString()}); db.equitify.log.push(`${new Date().toLocaleTimeString()} PROPOSAL ${asset} ${mode} ${qty} - ${reason}`); livelyUpdate(); saveFast(); };
-window.advanceEquitify=(i)=>{ if(current!==0) return; let p=db.equitify.proposals[i]; if(!p) return; if(p.stage==='ADMIN'){ fillEquitify(i); return; } p.stage=nextStage(p.stage); db.equitify.log.push(`${new Date().toLocaleTimeString()} ${p.asset} moved to ${p.stage}`); livelyUpdate(); saveFast(); };
-window.rejectEquitify=(i)=>{ if(current!==0) return; db.equitify.proposals.splice(i,1); livelyUpdate(); saveFast(); };
-function fillEquitify(i){
-  let p=db.equitify.proposals[i]; if(!p) return; let acc=db.accounts[8]; if(!acc) return;
-  let asset=p.asset; let isBuy = p.mode==='ACCUMULATION'||p.mode==='MARKUP';
-  let price = isBuy ? getAskFor(asset) : getBidFor(asset);
-  let gross=p.qty*price; let comm=gross*0.005;
-  if(isBuy){ if(gross+comm>acc.bal){ alert('Equitify no cash'); return; } acc.bal-=gross+comm; if(asset==='OIL'){ let old=db.mid; let nc=acc.holdings.OIL*(acc.avgOIL||0)+gross; acc.holdings.OIL+=p.qty; acc.avgOIL=acc.holdings.OIL>0?nc/acc.holdings.OIL:0; db.mid=Math.max(1,db.mid+p.qty*0.01); db.candles.push({t:Date.now(),o:old,h:Math.max(old,db.mid)+0.5,l:Math.min(old,db.mid)-0.3,c:db.mid}); } else { let old=assets.KESCOIN.price; let nc=acc.holdings.KESCOIN*(acc.avgKESCOIN||0)+gross; acc.holdings.KESCOIN+=p.qty; acc.avgKESCOIN=acc.holdings.KESCOIN>0?nc/acc.holdings.KESCOIN:0; assets.KESCOIN.price=Math.max(10,assets.KESCOIN.price+p.qty*0.01); db.kesCoinCandles.push({t:Date.now(),o:old,h:Math.max(old,assets.KESCOIN.price)+0.5,l:Math.min(old,assets.KESCOIN.price)-0.3,c:assets.KESCOIN.price}); } }
-  else { if(asset==='OIL'){ if(p.qty>acc.holdings.OIL){alert('Equitify no shares');return;} let realized=(price-(acc.avgOIL||0))*p.qty-comm; acc.realizedPL+=realized; acc.bal+=gross-comm; acc.holdings.OIL-=p.qty; let old=db.mid; db.mid=Math.max(1,db.mid-p.qty*0.02); db.candles.push({t:Date.now(),o:old,h:Math.max(old,db.mid)+0.2,l:Math.min(old,db.mid)-0.8,c:db.mid}); } else { if(p.qty>acc.holdings.KESCOIN){alert('Equitify no KES COIN');return;} let realized=(price-(acc.avgKESCOIN||0))*p.qty-comm; acc.realizedPL+=realized; acc.bal+=gross-comm; acc.holdings.KESCOIN-=p.qty; let old=assets.KESCOIN.price; assets.KESCOIN.price=Math.max(10,assets.KESCOIN.price-p.qty*0.02); db.kesCoinCandles.push({t:Date.now(),o:old,h:Math.max(old,assets.KESCOIN.price)+0.2,l:Math.min(old,assets.KESCOIN.price)-0.8,c:assets.KESCOIN.price}); } }
-  db.equitify.log.push(`${new Date().toLocaleTimeString()} FILLED ${p.asset} ${p.mode} ${p.qty} @ ${price.toFixed(2)}`);
-  db.equitify.proposals.splice(i,1); db.equitify.phase=p.mode; livelyUpdate(); saveFast();
+function requestWithdrawal(){
+  if(current===null) return alert('Login first');
+  let amt=parseFloat($('withAmt').value); let phone=$('withPhone').value.trim(); if(!amt||amt<=0) return alert('Enter amount'); if(!phone) return alert('Enter M-Pesa number');
+  let a=getAcc(current); if(amt>a.bal) return alert('Insufficient '+fmt(a.bal));
+  let w={id:Date.now(),memberIdx:current,memberName:MEMBERS[current].name,amount:amt,phone,status:'PENDING',time:Date.now(),timeStr:new Date().toLocaleString()};
+  db.withdrawals.push(w); db.ledger.push(`${new Date().toLocaleTimeString()} REQUEST WITHDRAWAL ${fmt(amt)} by ${w.memberName} - WAITING ADMIN`);
+  $('withAmt').value=''; $('withPhone').value=''; render(); saveToFirebase(); alert('✅ Withdrawal request sent to Admin! Waiting approval.');
 }
-window.generateEquitifyAnalysis=()=>{ let el=document.getElementById('eqAnalysis'); if(!el) return; let fear=db.fear||0; let oilTrend=db.mid>224?'UP':'DOWN'; let coinTrend=assets.KESCOIN.price>150?'UP':'DOWN'; el.innerHTML=`<b>OIL:</b> ${db.mid.toFixed(2)} (${oilTrend}) • Fear ${Math.round(fear)} • ${fear>50?'High fear - be careful':'Calm - good to accumulate'}<br><b>KES COIN:</b> ${assets.KESCOIN.price.toFixed(2)} (${coinTrend}) • Trade-driven only<br><b>News:</b> ${(db.news||[]).length} headlines • Latest: ${(db.news||[]).slice(-1)[0]?.t||'None'}<br><b>Suggestion:</b> ${fear>50?'Wait / Shakeout':'Accumulation / Markup if Guard confirms'}`; };
-window.useAnalysisForProposal=()=>{ let r=document.getElementById('eqReason'); if(r) r.value='Fear '+Math.round(db.fear||0)+' - '+ (db.fear>50?'Wait':'Accumulate') +' - OIL '+db.mid.toFixed(2)+' / KES '+assets.KESCOIN.price.toFixed(2); };
-window.saveEquitifyStartingBalance=()=>{ if(current!==0) return; let v=parseFloat(document.getElementById('eqStartBalInput').value||1000); db.equitify.startCash=v; let acc=db.accounts[8]; if(acc && acc.bal===1000) acc.bal=v; livelyUpdate(); saveFast(); alert('Starting balance saved: '+fmt(v)); };
-window.resetEquitifyDay=()=>{ if(current!==0) return; db.equitify.moveUsed=0; db.equitify.lossUsed=0; db.equitify.dayOpen=getMid(); livelyUpdate(); saveFast(); };
-window.resetCandles=()=>{ if(current!==0) return; if(!confirm('Reset chart?')) return; let price=224; let base=new Date(2026,10,11); db.candles=[]; for(let i=29;i>=0;i--){let d=new Date(base); d.setDate(base.getDate()-i); let open=price; let ch=(Math.random()-0.48)*1.8; let close=Math.max(1,open+ch); db.candles.push({t:d.getTime(),o:open,h:Math.max(open,close)+0.5,l:Math.max(1,Math.min(open,close)-0.5),c:close}); price=close;} db.mid=price; livelyUpdate(); saveFast(); };
-function drawCandles(canvasId){
-  let c=document.getElementById(canvasId); if(!c) return;
-  let dpr=window.devicePixelRatio||1; let w=c.clientWidth||c.parentElement.clientWidth||600; let h=c.clientHeight||200;
-  if(c.width!==w*dpr){ c.width=w*dpr; c.height=h*dpr; }
-  let ctx=c.getContext('2d'); ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,w,h);
-  let all=getCandlesFor(currentAsset); if(!all.length) return;
-  let total=all.length; let start=Math.max(0, total - tvState.visible - tvState.offset); let end=Math.min(total, start+tvState.visible); let vis=all.slice(start,end); if(!vis.length) return;
-  let min=Math.min(...vis.map(x=>x.l)); let max=Math.max(...vis.map(x=>x.h)); let range=(max-min)||1; min-=range*0.05; max+=range*0.05; range=max-min;
-  let pl=52, pr=70, pt=10, pb=22; let cw=w-pl-pr; let ch=h-pt-pb; let bw=Math.max(4, (cw/vis.length)*0.62);
-  ctx.font='10px JetBrains Mono'; ctx.fillStyle='#8b93a7'; ctx.textAlign='right';
-  for(let i=0;i<=4;i++){ let v=max - (range*i/4); let y=pt+ch*i/4; ctx.fillText(v.toFixed(2), pl-6, y+3); ctx.strokeStyle='rgba(255,255,255,0.06)'; ctx.beginPath(); ctx.moveTo(pl,y); ctx.lineTo(w-pr,y); ctx.stroke(); }
-  vis.forEach((cd,i)=>{ let x=pl + (i+0.5)*(cw/vis.length); let yO=pt+ch*(1-(cd.o-min)/range); let yC=pt+ch*(1-(cd.c-min)/range); let yH=pt+ch*(1-(cd.h-min)/range); let yL=pt+ch*(1-(cd.l-min)/range); let up=cd.c>=cd.o; let col=up?'#00d395':'#ff4757'; ctx.strokeStyle=col; ctx.lineWidth=1; ctx.beginPath(); ctx.moveTo(x,yH); ctx.lineTo(x,yL); ctx.stroke(); ctx.fillStyle=col; ctx.fillRect(x-bw/2, Math.min(yO,yC), bw, Math.max(2, Math.abs(yC-yO))); });
-  ctx.fillStyle='#FFD700'; ctx.font='11px JetBrains Mono'; ctx.textAlign='left'; ctx.fillText('Last: '+vis[vis.length-1].c.toFixed(2), pl, 14);
-  let hoverIdx=tvState.hover-start; if(tvState.hover>=start && tvState.hover<end){ let cd=vis[hoverIdx]; let ohlc=`O ${cd.o.toFixed(2)} • H ${cd.h.toFixed(2)} • L ${cd.l.toFixed(2)} • C ${cd.c.toFixed(2)}`; let el=document.getElementById(canvasId==='candleCanvas'?'tvOhlcMini':'tvOhlcFull'); if(el) el.textContent=ohlc; }
+function approveDeposit(id){
+  if(current!==0) return alert('ADMIN ONLY — Login as CEO 0000');
+  id=Number(id); let dep=db.deposits.find(d=>Number(d.id)===id); if(!dep) return alert('Deposit not found — tap Force Refresh');
+  if(dep.status==='COMPLETED') return alert('Already approved ✅');
+  let a=getAcc(dep.memberIdx); let fee=dep.amount*DEPOSIT_FEE, net=dep.amount-fee; a.bal=(a.bal||0)+net; a.totDep=(a.totDep||0)+dep.amount; db.totComp+=fee; dep.status='COMPLETED';
+  db.ledger.push(`${new Date().toLocaleTimeString()} ADMIN APPROVED DEPOSIT ${fmt(dep.amount)} for ${dep.memberName} - Net ${fmt(net)} added - Fee 1.5% ${fmt(fee)}`);
+  render(); saveToFirebase(); alert(`✅ Approved! ${dep.memberName} got ${fmt(net)} (Fee 1.5% = ${fmt(fee)})`);
 }
-// === MOBILE FEEL ONLY ===
-(function(){
-  document.addEventListener('touchstart', function(){}, {passive:true});
-  let rT;
-  window.addEventListener('resize', function(){ clearTimeout(rT); rT=setTimeout(function(){ try{drawCandles('candleCanvas');}catch(e){} try{if(!document.getElementById('tab-charts').classList.contains('hidden')) drawCandles('fullCandleCanvas');}catch(e){} },150); });
-  document.addEventListener('touchstart', function(e){ if(e.target.tagName!=='INPUT'&&e.target.tagName!=='SELECT'&&e.target.tagName!=='TEXTAREA'){ let a=document.activeElement; if(a&&(a.tagName==='INPUT'||a.tagName==='TEXTAREA')) a.blur(); } }, {passive:true});
+function rejectDeposit(id){ if(current!==0) return alert('ADMIN ONLY'); db.deposits=db.deposits.filter(d=>Number(d.id)!==Number(id)); render(); saveToFirebase(); }
+function approveWithdrawal(id){
+  if(current!==0) return alert('ADMIN ONLY — Login as CEO 0000');
+  id=Number(id); let w=db.withdrawals.find(d=>Number(d.id)===id); if(!w) return alert('Withdrawal not found — tap Force Refresh');
+  if(w.status==='COMPLETED') return alert('Already approved ✅');
+  let a=getAcc(w.memberIdx); if(!a||w.amount>a.bal) return alert('Member has insufficient balance');
+  let oldP=price; a.bal-=w.amount; a.totWith=(a.totWith||0)+w.amount; w.status='COMPLETED'; price=Math.max(10,price-w.amount/80000); pushCandle(oldP);
+  db.ledger.push(`${new Date().toLocaleTimeString()} ADMIN APPROVED WITHDRAWAL ${fmt(w.amount)} for ${w.memberName}`);
+  render(); saveToFirebase(); alert(`✅ Withdrawal approved! ${fmt(w.amount)} to ${w.phone}`);
+}
+function rejectWithdrawal(id){ if(current!==0) return alert('ADMIN ONLY'); db.withdrawals=db.withdrawals.filter(d=>Number(d.id)!==Number(id)); render(); saveToFirebase(); }
+function setCompanyProfit(){
+  if(current!==0) return alert('CEO ONLY'); let p=parseFloat($('compProfitInput').value); if(!p) return alert('Enter P/L e.g 100000');
+  let half=p/2; db.totComp+=p; db.totReinvest+=half; db.hidden+=half; let oldP=price; price=Math.max(10,price+half/200000);
+  if(p<0) db.fear+=Math.abs(p)/50000; else db.fear=Math.max(0,db.fear-Math.abs(p)/80000);
+  pushCandle(oldP); db.ledger.push(`${new Date().toLocaleTimeString()} COMPANY ${p>0?'PROFIT':'LOSS'} ${fmt(p)}`); render(); queueChart(); saveToFirebase(); alert(`✅ Company ${p>0?'profit':'loss'} recorded: ${fmt(p)}`);
+}
+function triggerDividends(){
+  if(current!==0) return alert('CEO ONLY');
+  // BLOCK if not dividend day - 2x per month rule
+  let today=new Date();
+  if(!isDividendDay(today)){
+    let next=getNextDividend(today);
+    let s=getDividendSchedule();
+    alert(`❌ NOT A DIVIDEND DAY!\n\nDividends are ONLY 2x per month: ${s.day1}th & ${s.day2}nd\n\nToday: ${fmtDate(today)}\nNext dividend: ${next?fmtDate(next):'-'}\n\nTo pay today, go to Calendar tab → Add One-Off Dividend Date for today, then try again.`);
+    switchTab('calendar');
+    return;
+  }
+  if(db.hidden<=0) return alert('No hidden pool — record company profit first');
+  let total=Object.keys(db.accounts).slice(0,8).reduce((s,k)=>s+((db.accounts[k].shares||0)),0); if(total===0) return alert('No shares held');
+  let pool=db.hidden; Object.keys(db.accounts).forEach(k=>{ if(Number(k)>=8) return; let a=db.accounts[k]; let sh=a.shares||0; if(!sh) return; let gross=pool*(sh/total); let payout=gross*0.98; a.bal+=payout; a.realized=(a.realized||0)+payout; });
+  $('lastDiv').textContent=`Pool ${fmt(pool)} to ${total} shares — Equitify excluded — ${fmtDate(today)}`;
+  db.hidden=0;
+  if(!db.dividendHistory) db.dividendHistory=[];
+  db.dividendHistory.push({date:dateKey(today), amount:pool, time:new Date().toLocaleString()});
+  db.ledger.push(`${new Date().toLocaleTimeString()} DIVIDENDS ${fmt(pool)} to members on ${fmtDate(today)} — Scheduled 2x/month`);
+  render(); saveToFirebase(); alert(`✅ Dividends paid! Pool ${fmt(pool)} shared on ${fmtDate(today)}`);
+}
+function saveMembers(){
+  if(current!==0) return alert('CEO ONLY'); let nm=[]; for(let i=0;i<8;i++){ let n=$('mname_'+i).value.trim(), p=$('mpin_'+i).value.trim(); if(!n) continue; nm.push({name:n,pin:p}); }
+  if(nm.length===8){ MEMBERS.length=0; nm.forEach(m=>MEMBERS.push(m)); $('memberSelect').innerHTML=MEMBERS.map((m,i)=>`<option value="${i}">${i+1}. ${m.name}</option>`).join(''); }
+  render(); saveToFirebase(); alert('Members saved ✅');
+}
+function resetAllZero(){
+  if(current!==0) return alert('CEO ONLY'); if(!confirm('Reset all to 200? Equitify resets to 1000. Calendar schedule stays 15 & 30.')) return;
+  db={accounts:{},deposits:[],withdrawals:[],news:[],ledger:[],chat:[],totComp:0,totReinvest:0,hidden:0,fear:0,equitify:{phase:'ACCUMULATION',startCash:1000,proposals:[],log:["EQUITIFY reset to 1000"]},eqAcc:{bal:1000,shares:0,avg:0,realized:0},dividendSchedule:{day1:15,day2:30},dividendOneOffs:[],calEvents:[],dividendHistory:[]};
+  MEMBERS.forEach((m,i)=>{ db.accounts[i]={bal:0,shares:0,avg:0,totDep:0,totWith:0,realized:0}; });
+  price=START_PRICE; candles=[]; makeCandles(); tv.offset=0; tv.visible=30; render(); renderCalendar(); queueChart(); saveToFirebase(); try{localStorage.removeItem('kes_final_cal_db');}catch(e){} alert('✅ All reset to 200');
+}
+function resetEquitifyOnly(){
+  if(current!==0) return alert('CEO ONLY'); db.eqAcc={bal:1000,shares:0,avg:0,realized:0}; db.equitify={phase:'ACCUMULATION',startCash:1000,proposals:[],log:["EQUITIFY reset to 1000"]}; render(); saveToFirebase(); alert('✅ Equitify reset to 1000. Members untouched.');
+}
+function genEqAnalysis(){
+  let el=$('eqAnalysis'); if(!el) return; let fear=Math.round(db.fear||0); let news=(db.news||[]).slice(-1)[0];
+  el.innerHTML=`<b>KES COIN @ ${price.toFixed(2)} KES</b> • Bid ${bid().toFixed(2)} / Ask ${ask().toFixed(2)} • Spread 4.00<br><b>Fear:</b> ${fear} — ${fear<20?'Calm':fear<50?'Caution':'Fear'}<br><b>Phase:</b> ${db.equitify.phase}<br><b>News:</b> ${news?news.t:'No news yet'}<br><b>Equitify:</b> Cash ${fmt(db.eqAcc.bal)} • Shares ${db.eqAcc.shares}`;
+}
+function useAnalysis(){ let r=$('eqReason'); if(r) r.value=`Fear ${Math.round(db.fear||0)} — KES COIN @ ${price.toFixed(2)} — Phase ${db.equitify.phase}`; }
+function createEqProposal(){
+  if(current!==0) return alert('CEO ONLY'); let qty=parseFloat($('eqQty').value||0); let mode=$('eqMode').value; let reason=$('eqReason').value.trim()||'Institutional proposal'; if(!qty||qty<=0) return alert('Enter shares');
+  db.equitify.proposals.push({mode,qty,reason,status:'PENDING',time:Date.now()}); db.equitify.log.push(`${new Date().toLocaleTimeString()} PROPOSAL ${mode} ${qty} KES COIN — ${reason}`); render(); saveToFirebase(); alert('✅ Proposal submitted');
+}
+function saveEqStart(){ if(current!==0) return alert('CEO ONLY'); db.equitify.startCash=parseFloat($('eqStartBalInput').value||1000); render(); saveToFirebase(); alert('✅ Starting balance saved'); }
+function resetEqDay(){ if(current!==0) return alert('CEO ONLY'); render(); saveToFirebase(); alert('✅ Day counters reset'); }
+function fillEq(idx){
+  if(current!==0) return alert('ADMIN ONLY'); let p=db.equitify.proposals[idx]; if(!p||p.status==='FILLED') return alert('Already filled');
+  let acc=db.eqAcc, qty=p.qty, isBuy=(p.mode==='ACCUMULATION'||p.mode==='MARKUP'), pr=isBuy?ask():bid(), gross=qty*pr, comm=gross*TRADE_FEE, oldP=price;
+  if(isBuy){ let tot=gross+comm; if(tot>acc.bal) return alert('Equitify insufficient cash '+fmt(acc.bal)); acc.bal-=tot; let nc=acc.shares*acc.avg+gross; acc.shares+=qty; acc.avg=acc.shares>0?nc/acc.shares:0; price=Math.max(10,price+qty*0.01); }
+  else { if(qty>acc.shares) return alert('Equitify only has '+acc.shares); let realized=(pr-acc.avg)*qty-comm; acc.realized+=realized; acc.bal+=gross-comm; acc.shares-=qty; if(acc.shares===0) acc.avg=0; price=Math.max(10,price-qty*0.02*(1+db.fear/100)); }
+  pushCandle(oldP); p.status='FILLED'; db.equitify.phase=p.mode; db.equitify.log.push(`${new Date().toLocaleTimeString()} FILLED ${p.mode} ${qty} KES COIN @ ${pr.toFixed(2)}`); db.ledger.push(`${new Date().toLocaleTimeString()} EQUITIFY (SEPARATE) ${isBuy?'BUY':'SELL'} ${qty} KES COIN @ ${pr.toFixed(2)}`);
+  render(); queueChart(); saveToFirebase(); alert('✅ Equitify Filled! Price moved.');
+}
+function rejectEq(idx){ if(current!==0) return alert('ADMIN ONLY'); db.equitify.proposals.splice(idx,1); render(); saveToFirebase(); }
+function publishNews(){
+  if(current!==0) return alert('CEO ONLY'); let t=$('newsTitle').value.trim(), b=$('newsBody').value.trim(); if(!t) return alert('Enter headline');
+  db.news.push({id:Date.now(),t,body:b,p:price,time:new Date().toLocaleString(),author:MEMBERS[current].name}); db.ledger.push(`${new Date().toLocaleTimeString()} NEWS: ${t}`); $('newsTitle').value=''; $('newsBody').value=''; render(); saveToFirebase(); alert('✅ News published');
+}
+function sendChat(){
+  if(current===null) return alert('Login first'); let inp=$('chatInput'); let text=inp.value.trim(); if(!text) return;
+  db.chat.push({id:Date.now()+Math.random(),memberIdx:current,name:MEMBERS[current].name,text:text.slice(0,500),time:new Date().toLocaleString()}); if(db.chat.length>200) db.chat=db.chat.slice(-200); inp.value=''; render(); saveToFirebase();
+}
+function deleteChat(id){ if(current!==0) return alert('Admin only'); db.chat=db.chat.filter(m=>m.id!==id); render(); saveToFirebase(); }
+function renderFAQ(){ let el=$('faqList'); if(!el) return; el.innerHTML=FAQS.map((f,i)=>`<div class="faq"><button class="faq-q" onclick="toggleFaq(this)"><span>${i+1}. ${f[0]}</span><span>＋</span></button><div class="faq-a">${f[1]}</div></div>`).join(''); }
+function toggleFaq(btn){ let item=btn.parentElement; let was=item.classList.contains('open'); document.querySelectorAll('.faq').forEach(x=>x.classList.remove('open')); if(!was) item.classList.add('open'); }
+function queueChart(){ if(chartQueued) return; chartQueued=true; requestAnimationFrame(()=>{ chartQueued=false; drawChart('candleCanvas'); }); }
+function queueChartFull(){ if(chartQueued) return; chartQueued=true; requestAnimationFrame(()=>{ chartQueued=false; drawChart('fullCandleCanvas'); drawChart('candleCanvas'); }); }
+function setRange(n,btn){ if(n==='all'){ tv.visible=Math.max(30,candles.length); tv.offset=0; } else { tv.visible=n; tv.offset=0; } queueChart(); queueChartFull(); }
+function zoomChart(d){ if(d>0) tv.visible=Math.max(8,tv.visible-4); else tv.visible=Math.min(80,tv.visible+6); queueChart(); queueChartFull(); }
+function resetCandles(){ if(current!==0) return alert('CEO ONLY'); if(!confirm('Reset chart?')) return; candles=[]; makeCandles(); tv.offset=0; tv.visible=30; render(); queueChart(); queueChartFull(); saveToFirebase(); }
+function drawChart(canvasId){
+  let canvas=$(canvasId); if(!canvas) return; let ctx=canvas.getContext('2d'); if(!candles.length) makeCandles();
+  let dpr=Math.min(2,window.devicePixelRatio||1); let w=canvas.clientWidth||canvas.parentElement.clientWidth-24||360; let h=canvas.clientHeight||canvas.height;
+  if(canvas.width!==w*dpr){ canvas.width=w*dpr; canvas.height=h*dpr; } ctx.setTransform(dpr,0,0,dpr,0,0);
+  let light=document.documentElement.getAttribute('data-theme')==='light';
+  ctx.fillStyle=light?'#fff':'#0b0e1e'; ctx.fillRect(0,0,w,h);
+  let total=candles.length, start=Math.max(0,total-tv.visible-tv.offset), end=Math.min(total,start+tv.visible), view=candles.slice(start,end); if(!view.length) return;
+  let pl=10, pr=72, topPad=10, botPad=22, cw=w-pl-pr, ch=h-topPad-botPad;
+  let min=Math.min(...view.map(c=>c.l)), max=Math.max(...view.map(c=>c.h)), pad=(max-min)*0.08||1; min-=pad; max+=pad; let range=max-min||1;
+  let y=v=>topPad+(max-v)/range*ch, x=i=>pl+(i+0.5)*(cw/view.length);
+  ctx.strokeStyle=light?'#e2e8f0':'#1e2642'; ctx.lineWidth=1; ctx.font='10px JetBrains Mono'; ctx.textAlign='left';
+  for(let i=0;i<=5;i++){ let yy=topPad+i*ch/5; ctx.beginPath(); ctx.moveTo(pl,yy); ctx.lineTo(w-pr,yy); ctx.stroke(); ctx.fillStyle=light?'#64748b':'#8b93a7'; ctx.fillText((max-(i/5)*range).toFixed(2), w-pr+6, yy+3); }
+  let step=Math.max(1,Math.floor(view.length/5));
+  for(let i=0;i<view.length;i+=step){ let xx=x(i); ctx.strokeStyle=light?'#f1f5f9':'rgba(30,38,66,.5)'; ctx.beginPath(); ctx.moveTo(xx,topPad); ctx.lineTo(xx,topPad+ch); ctx.stroke(); ctx.fillStyle=light?'#64748b':'#8b93a7'; ctx.textAlign='center'; let d=new Date(view[i].t); ctx.fillText(d.toLocaleDateString('en-KE',{day:'2-digit',month:'short'}), xx, h-6); }
+  ctx.textAlign='left';
+  view.forEach((c,i)=>{ let bw=Math.max(4,(cw/view.length)*0.6); let up=c.c>=c.o; let col=up?(light?'#059669':'#26a69a'):(light?'#dc2626':'#ef5350'); ctx.strokeStyle=col; ctx.fillStyle=col; ctx.beginPath(); ctx.moveTo(x(i),y(c.h)); ctx.lineTo(x(i),y(c.l)); ctx.stroke(); let top=y(Math.max(c.o,c.c)), bot=y(Math.min(c.o,c.c)); ctx.fillRect(x(i)-bw/2,top,bw,Math.max(1.5,bot-top)); });
+  let last=view[view.length-1]; let lc=last.c>=last.o?(light?'#059669':'#26a69a'):(light?'#dc2626':'#ef5350');
+  ctx.strokeStyle=lc; ctx.setLineDash([4,4]); ctx.beginPath(); ctx.moveTo(pl,y(last.c)); ctx.lineTo(w-pr,y(last.c)); ctx.stroke(); ctx.setLineDash([]);
+  ctx.fillStyle=lc; ctx.fillRect(w-pr,y(last.c)-10,70,20); ctx.fillStyle='#fff'; ctx.font='bold 11px JetBrains Mono'; ctx.fillText(last.c.toFixed(2), w-pr+6, y(last.c)+4);
+  let hoverC=(tv.hover>=0&&tv.hover>=start&&tv.hover<end)?candles[tv.hover]:last;
+  let ohlcEl=canvasId==='candleCanvas'?$('tvOhlc'):null; if(ohlcEl&&hoverC) ohlcEl.textContent=`O ${hoverC.o.toFixed(2)} • H ${hoverC.h.toFixed(2)} • L ${hoverC.l.toFixed(2)} • C ${hoverC.c.toFixed(2)}`;
+  if(tv.crossX>pl&&tv.crossX<w-pr&&tv.hover>=0){ ctx.strokeStyle=light?'#94a3b8':'rgba(255,255,255,.3)'; ctx.setLineDash([3,3]); ctx.beginPath(); ctx.moveTo(tv.crossX,topPad); ctx.lineTo(tv.crossX,topPad+ch); ctx.stroke(); ctx.setLineDash([]); }
+}
+['candleCanvas','fullCandleCanvas'].forEach(id=>{
+  let c=$(id); if(!c) return;
+  c.addEventListener('pointermove', e=>{ let r=c.getBoundingClientRect(); tv.crossX=e.clientX-r.left; tv.crossY=e.clientY-r.top; let total=candles.length, start=Math.max(0,total-tv.visible-tv.offset); let idx=Math.floor((tv.crossX-52)/((r.width-122)/tv.visible)); tv.hover=start+idx; if(tv.hover<0||tv.hover>=total) tv.hover=-1; queueChart(); });
+  c.addEventListener('pointerleave', ()=>{ tv.hover=-1; tv.crossX=-1; queueChart(); });
+  c.addEventListener('pointerdown', e=>{ tv.dragging=true; tv.dragStartX=e.clientX; tv.dragStartOffset=tv.offset; });
+  window.addEventListener('pointermove', e=>{ if(!tv.dragging) return; let dx=e.clientX-tv.dragStartX; let total=candles.length; tv.offset=Math.max(0,Math.min(Math.max(0,total-tv.visible), tv.dragStartOffset-Math.round(dx*0.2))); queueChart(); });
+  window.addEventListener('pointerup', ()=>{ tv.dragging=false; });
+});
+(function init(){
+  loadLocal(); makeCandles();
+  MEMBERS.forEach((m,i)=>{ if(!db.accounts[i]) db.accounts[i]={bal:0,shares:0,avg:0,totDep:0,totWith:0,realized:0}; });
+  $('memberSelect').innerHTML=MEMBERS.map((m,i)=>`<option value="${i}">${i+1}. ${m.name}</option>`).join('');
+  let setup=$('adminSetup'); if(setup) setup.innerHTML=MEMBERS.map((m,i)=>`<div class="grid2"><input id="mname_${i}" value="${m.name}"><input id="mpin_${i}" type="password" value="${m.pin}"></div>`).join('');
+  renderFAQ(); calcCost(); queueChart(); setSyncUI(false); renderCalendar(); updateDividendUI();
+  setTimeout(initFirebase, 100);
 })();
-renderMembers(); init();
-</script>
-</body>
-</html>
+</script></body></html>
